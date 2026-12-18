@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "channel": "staging",
+ "releases": [
+  {
+   "version": "0.2.3.0",
+   "build": 25,
+   "commit": "72f5f36",
+   "date": "2026-12-18T02:31:34Z",
+   "sources": {
+    "2026-12-17-notas-del-parche.json": "a43ab4437216"
+   },
+   "added": [
+    {
+     "es": "Notas del parche en el launcher y en vetusrex.online: lo agregado, lo modificado y lo eliminado en cada versión.",
+     "en": "Patch notes in the launcher and on vetusrex.online: what each version adds, modifies and removes.",
+     "de": "Patchnotizen im Launcher und auf vetusrex.online: was jede Version hinzufügt, ändert und entfernt."
+    }
+   ],
+   "modified": [],
+   "removed": []
+  }
+ ]
+}

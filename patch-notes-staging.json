@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 30,
+   "commit": "fed7eff",
+   "date": "2026-12-18T19:25:54Z",
+   "sources": {
+    "2026-12-18-companion-en-vivo.json": "aae66e4d47c4"
+   },
+   "added": [
+    {
+     "es": "Companion en vivo: con el juego abierto, vetusrex.online/companion muestra en el celular la posición en el mapa, el grupo, los pings y las barras de vida, maná y XP.",
+     "en": "Live companion: with the game open, vetusrex.online/companion shows the map position, party, pings and health, mana and XP bars on a phone.",
+     "de": "Live-Companion: Bei laufendem Spiel zeigt vetusrex.online/companion auf dem Handy die Position auf der Karte, die Gruppe, Pings sowie Lebens-, Mana- und XP-Leisten."
+    },
+    {
+     "es": "El marcador del mapa se puede poner y quitar desde el companion; el juego lo confirma en el chat.",
+     "en": "The map marker can be placed and removed from the companion; the game confirms it in chat.",
+     "de": "Die Kartenmarkierung lässt sich im Companion setzen und entfernen; das Spiel bestätigt es im Chat."
+    }
+   ],
+   "modified": [],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 28,
    "commit": "8a81607",
    "date": "2026-12-18T18:46:16Z",

@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 28,
+   "commit": "8a81607",
+   "date": "2026-12-18T18:46:16Z",
+   "sources": {
+    "2026-12-18-launcher-cuenta-antes-de-bajar.json": "ba797ac67d92"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "El launcher no baja el juego hasta confirmar la cuenta: con la sesión recordada, Instalar y Actualizar esperan a que el servidor la acepte.",
+     "en": "The launcher no longer downloads the game until the account is confirmed: with a remembered session, Install and Update wait for the server to accept it.",
+     "de": "Der Launcher lädt das Spiel erst herunter, wenn das Konto bestätigt ist: Bei gespeicherter Anmeldung warten Install und Update, bis der Server sie annimmt."
+    },
+    {
+     "es": "Corregido: cerrar sesión en el launcher no cortaba la descarga del juego, que seguía detrás de la pantalla de inicio de sesión.",
+     "en": "Fixed: signing out of the launcher did not stop a game download, which kept running behind the sign-in screen.",
+     "de": "Behoben: Das Abmelden im Launcher hat einen laufenden Spiel-Download nicht abgebrochen, er lief hinter dem Anmeldebildschirm weiter."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 26,
    "commit": "ce16232",
    "date": "2026-12-18T18:27:25Z",

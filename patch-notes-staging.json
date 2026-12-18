@@ -4,6 +4,44 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 34,
+   "commit": "63c6e2c",
+   "date": "2026-12-18T20:41:21Z",
+   "sources": {
+    "2026-12-18-idioma-al-momento.json": "3187f1086fdc"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Cambiar el idioma en Opciones lo cambia en el momento, sin reiniciar el juego ni salir de la partida.",
+     "en": "Changing the language in Options now takes effect right away, without restarting the game or leaving the session.",
+     "de": "Ein Sprachwechsel in den Optionen wirkt jetzt sofort, ohne Neustart und ohne die laufende Partie zu verlassen."
+    },
+    {
+     "es": "Corregido: el muelle de la Casa del muelle y el puente de madera del río se veían blancos.",
+     "en": "Fixed: the Dock House pier and the wooden bridge over the river looked white.",
+     "de": "Behoben: Der Steg am Dock House und die Holzbrücke über den Fluss waren weiß."
+    },
+    {
+     "es": "Los globos de lo que dicen los NPC, como Andren el pescador, se leen nítidos, también con la calidad gráfica baja.",
+     "en": "NPC speech bubbles, like those of Andren the fisherman, are now sharp, even on low graphics quality.",
+     "de": "Die Sprechblasen der NPCs, etwa von Andren dem Fischer, sind jetzt scharf, auch bei niedriger Grafikqualität."
+    },
+    {
+     "es": "Corregido: la armadura de Nivo, el herrero, se veía rota desde algunos ángulos. Ahora lleva la de bronce del Juramento Carmesí.",
+     "en": "Fixed: Nivo the blacksmith's armor looked broken from some angles. He now wears the bronze Crimson Oath set.",
+     "de": "Behoben: Die Rüstung von Nivo, dem Schmied, sah aus manchen Winkeln kaputt aus. Er trägt jetzt das bronzene Crimson-Oath-Set."
+    },
+    {
+     "es": "El marcador del mapa y los pings de un jugador desaparecen apenas se desconecta. El marcador ya no queda guardado para la próxima vez que se entra al juego.",
+     "en": "A player's map marker and pings now disappear as soon as they disconnect. The map marker is no longer kept for the next time the game is entered.",
+     "de": "Kartenmarkierung und Pings eines Spielers verschwinden jetzt, sobald die Verbindung getrennt wird. Die Markierung bleibt nicht mehr bis zum nächsten Spielstart gespeichert."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 30,
    "commit": "fed7eff",
    "date": "2026-12-18T19:25:54Z",

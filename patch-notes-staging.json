@@ -4,6 +4,30 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 26,
+   "commit": "ce16232",
+   "date": "2026-12-18T18:27:25Z",
+   "sources": {
+    "2026-12-18-instalador-linux.json": "a9a973ad2ef7"
+   },
+   "added": [
+    {
+     "es": "Vetus Rex para Linux (Mint 21, Ubuntu 22.04, Debian 12 o más nuevos): se instala con VetusRexInstaller-linux.deb y después se actualiza solo.",
+     "en": "Vetus Rex for Linux (Mint 21, Ubuntu 22.04, Debian 12 or newer): installs with VetusRexInstaller-linux.deb and then updates itself.",
+     "de": "Vetus Rex für Linux (Mint 21, Ubuntu 22.04, Debian 12 oder neuer): Installation mit VetusRexInstaller-linux.deb, danach aktualisiert es sich selbst."
+    }
+   ],
+   "modified": [
+    {
+     "es": "El instalador de Windows ahora se llama VetusRexInstaller-win.exe. Quien ya tiene el launcher no tiene que bajar nada.",
+     "en": "The Windows installer is now called VetusRexInstaller-win.exe. Nothing to download for anyone who already has the launcher.",
+     "de": "Das Windows-Installationsprogramm heißt jetzt VetusRexInstaller-win.exe. Wer den Launcher schon hat, muss nichts herunterladen."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 25,
    "commit": "72f5f36",
    "date": "2026-12-18T02:31:34Z",

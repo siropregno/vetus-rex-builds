@@ -4,6 +4,40 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 36,
+   "commit": "04a73eb",
+   "date": "2026-12-19T02:56:40Z",
+   "sources": {
+    "2026-12-18-puntos-mapa-misiones.json": "2bfcac817d30"
+   },
+   "added": [
+    {
+     "es": "Al cumplir un objetivo de una misión suena el mismo aviso que al aceptarla.",
+     "en": "Completing a quest objective now plays the same sound as accepting the quest.",
+     "de": "Beim Erfüllen eines Questziels ertönt jetzt derselbe Klang wie beim Annehmen der Quest."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Los puntos de habilidad y de atributo se asignan en cualquier lugar, menos en combate. Reiniciarlos sigue siendo solo en una zona segura.",
+     "en": "Skill and attribute points can now be spent anywhere except in combat. Resetting them still requires a safe zone.",
+     "de": "Fertigkeits- und Attributpunkte lassen sich jetzt überall verteilen, außer im Kampf. Zurücksetzen geht weiterhin nur in einer sicheren Zone."
+    },
+    {
+     "es": "La primera misión de Andren ahora es A lo barato, la de las arañas. Después siguen Hierbas para el camino y Un brebaje para las heridas.",
+     "en": "Andren's first quest is now Going cheap, the spider hunt, followed by Herbs for the road and A brew for the wounds.",
+     "de": "Andrens erste Quest ist jetzt Going cheap, die Spinnenjagd. Danach folgen Herbs for the road und A brew for the wounds."
+    },
+    {
+     "es": "El mapa y el minimapa muestran el terreno con sus colores actuales.",
+     "en": "The map and the minimap now show the terrain in its current colors.",
+     "de": "Karte und Minimap zeigen das Gelände jetzt in seinen aktuellen Farben."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 34,
    "commit": "63c6e2c",
    "date": "2026-12-18T20:41:21Z",

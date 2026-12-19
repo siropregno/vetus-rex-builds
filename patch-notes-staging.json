@@ -4,6 +4,61 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 38,
+   "commit": "261de33",
+   "date": "2026-12-19T14:32:41Z",
+   "sources": {
+    "2026-12-19-companion-chat-y-logros.json": "645b5f291629",
+    "2026-12-19-launcher-ultima-version-y-carpeta.json": "ae64f507226f"
+   },
+   "added": [
+    {
+     "es": "Chat de la partida en el companion: con el juego abierto, el celular ve General y los susurros, y puede escribir o contestar.",
+     "en": "Game chat in the companion: with the game open, a phone shows General and whispers and can write or reply.",
+     "de": "Spielchat im Companion: Bei laufendem Spiel zeigt das Handy Allgemein und Flüstern und kann schreiben oder antworten."
+    },
+    {
+     "es": "Nueva opción Aparecer desconectado en la lista de amigos (J): los amigos no ven el personaje ni la zona, salvo a quien se invitó.",
+     "en": "New Appear offline option in the friends list (J): friends don't see the character or zone, except whoever was invited.",
+     "de": "Neue Option „Appear offline“ in der Freundesliste (J): Freunde sehen weder Charakter noch Zone, außer Eingeladene."
+    },
+    {
+     "es": "El companion muestra los logros con su progreso y las recompensas por cobrar, y cuándo pasa Papá Noel.",
+     "en": "The companion shows achievements with their progress and unclaimed rewards, and when Santa Claus flies by.",
+     "de": "Der Companion zeigt Erfolge mit Fortschritt und offenen Belohnungen sowie, wann Santa Claus vorbeifliegt."
+    },
+    {
+     "es": "En el launcher se elige la carpeta del juego: \"Cambiar\" al lado de Instalar o en Opciones. Lo ya instalado se mueve ahí sin volver a bajarlo.",
+     "en": "The game folder can now be chosen in the launcher: \"Change\" next to Install or in Settings. An existing install is moved there without downloading it again.",
+     "de": "Der Spielordner lässt sich jetzt im Launcher wählen: \"Change\" neben Install oder in den Einstellungen. Eine vorhandene Installation wird dorthin verschoben, ohne erneuten Download."
+    }
+   ],
+   "modified": [
+    {
+     "es": "El companion en la compu ocupa toda la pantalla, sin franjas vacías a los costados.",
+     "en": "On a computer, the companion now fills the whole screen, without empty bands on the sides.",
+     "de": "Am Computer füllt der Companion jetzt den ganzen Bildschirm aus, ohne leere Streifen an den Seiten."
+    },
+    {
+     "es": "Solo se juega con la última versión: Jugar se fija si salió otra antes de abrir el juego y, si salió, pide Actualizar.",
+     "en": "Only the latest version can be played: Play checks for a newer one before starting the game and asks to Update if there is one.",
+     "de": "Gespielt wird nur noch mit der neuesten Version: Play prüft vor dem Start auf eine neuere und verlangt sonst ein Update."
+    },
+    {
+     "es": "Sin conexión con el servidor de versiones ya no se juega con lo instalado: el launcher pide reintentar y vuelve solo cuando hay conexión.",
+     "en": "Without a connection to the version server, the installed game can no longer be played: the launcher asks to retry and recovers by itself once connected.",
+     "de": "Ohne Verbindung zum Versionsserver lässt sich das installierte Spiel nicht mehr starten: Der Launcher bietet einen neuen Versuch an und erholt sich von selbst, sobald die Verbindung steht."
+    },
+    {
+     "es": "Si sale una versión nueva con el juego abierto, al elegir personaje avisa y vuelve al launcher para actualizar.",
+     "en": "If a new version comes out while the game is open, choosing a character shows a notice and returns to the launcher to update.",
+     "de": "Erscheint eine neue Version, während das Spiel läuft, erscheint bei der Charakterwahl ein Hinweis und es geht zurück zum Launcher zum Aktualisieren."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 36,
    "commit": "04a73eb",
    "date": "2026-12-19T02:56:40Z",

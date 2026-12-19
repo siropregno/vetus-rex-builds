@@ -4,6 +4,127 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 39,
+   "commit": "20de697",
+   "date": "2026-12-19T22:08:27Z",
+   "sources": {
+    "2026-12-18-lobizon-y-pombero.json": "edb4e45e290c",
+    "2026-12-19-zonas-seguras-y-primer-golpe.json": "ddb396cd9857"
+   },
+   "added": [
+    {
+     "es": "Bosque embrujado: una zona nueva al sur del Bosque infestado, con pomberos (nivel 7), lobizones (nivel 9) y una élite de cada uno.",
+     "en": "Haunted Forest: a new zone south of the Infested Forest, with Pomberos (level 7), Lobizons (level 9) and one elite of each.",
+     "de": "Haunted Forest: ein neues Gebiet südlich des Infested Forest mit Pomberos (Stufe 7), Lobizons (Stufe 9) und je einem Elite-Gegner."
+    },
+    {
+     "es": "El Atlas suma la zona con sus dos criaturas, y hay un logro nuevo: Explorador: Bosque embrujado.",
+     "en": "The Atlas now includes the zone and its two creatures, and there is a new achievement: Explorer: Haunted Forest.",
+     "de": "Der Atlas enthält jetzt das Gebiet mit seinen beiden Kreaturen, und es gibt einen neuen Erfolg: Explorer: Haunted Forest."
+    },
+    {
+     "es": "Chat de la partida en el companion: con el juego abierto, el celular ve General y los susurros, y puede escribir o contestar.",
+     "en": "Game chat in the companion: with the game open, a phone shows General and whispers and can write or reply.",
+     "de": "Spielchat im Companion: Bei laufendem Spiel zeigt das Handy Allgemein und Flüstern und kann schreiben oder antworten."
+    },
+    {
+     "es": "Nueva opción Aparecer desconectado en la lista de amigos (J): los amigos no ven el personaje ni la zona, salvo a quien se invitó.",
+     "en": "New Appear offline option in the friends list (J): friends don't see the character or zone, except whoever was invited.",
+     "de": "Neue Option „Appear offline“ in der Freundesliste (J): Freunde sehen weder Charakter noch Zone, außer Eingeladene."
+    },
+    {
+     "es": "El companion muestra los logros con su progreso y las recompensas por cobrar, y cuándo pasa Papá Noel.",
+     "en": "The companion shows achievements with their progress and unclaimed rewards, and when Santa Claus flies by.",
+     "de": "Der Companion zeigt Erfolge mit Fortschritt und offenen Belohnungen sowie, wann Santa Claus vorbeifliegt."
+    },
+    {
+     "es": "Al pasar el mouse por un efecto activo, propio o de un compañero, se ve su carta con los detalles y el tiempo que le queda.",
+     "en": "Hovering an active effect, on oneself or on a party member, shows its card with the details and the time left.",
+     "de": "Beim Überfahren eines aktiven Effekts, ob am eigenen Charakter oder an einem Gruppenmitglied, erscheint seine Karte mit Details und Restdauer."
+    },
+    {
+     "es": "Los casilleros vacíos del equipo también muestran su carta al pasar el mouse: qué va ahí y cómo se llena.",
+     "en": "Empty equipment slots now show a card on hover too: what goes there and how to fill it.",
+     "de": "Leere Ausrüstungsplätze zeigen beim Überfahren jetzt ebenfalls eine Karte: was hineingehört und wie er sich füllen lässt."
+    },
+    {
+     "es": "En el launcher se elige la carpeta del juego: \"Cambiar\" al lado de Instalar o en Opciones. Lo ya instalado se mueve ahí sin volver a bajarlo.",
+     "en": "The game folder can now be chosen in the launcher: \"Change\" next to Install or in Settings. An existing install is moved there without downloading it again.",
+     "de": "Der Spielordner lässt sich jetzt im Launcher wählen: \"Change\" neben Install oder in den Einstellungen. Eine vorhandene Installation wird dorthin verschoben, ohne erneuten Download."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Solo se juega con la última versión: Jugar se fija si salió otra antes de abrir el juego y, si salió, pide Actualizar.",
+     "en": "Only the latest version can be played: Play checks for a newer one before starting the game and asks to Update if there is one.",
+     "de": "Gespielt wird nur noch mit der neuesten Version: Play prüft vor dem Start auf eine neuere und verlangt sonst ein Update."
+    },
+    {
+     "es": "Sin conexión con el servidor de versiones ya no se juega con lo instalado: el launcher pide reintentar y vuelve solo cuando hay conexión.",
+     "en": "Without a connection to the version server, the installed game can no longer be played: the launcher asks to retry and recovers by itself once connected.",
+     "de": "Ohne Verbindung zum Versionsserver lässt sich das installierte Spiel nicht mehr starten: Der Launcher bietet einen neuen Versuch an und erholt sich von selbst, sobald die Verbindung steht."
+    },
+    {
+     "es": "Si sale una versión nueva con el juego abierto, al elegir personaje avisa y vuelve al launcher para actualizar.",
+     "en": "If a new version comes out while the game is open, choosing a character shows a notice and returns to the launcher to update.",
+     "de": "Erscheint eine neue Version, während das Spiel läuft, erscheint bei der Charakterwahl ein Hinweis und es geht zurück zum Launcher zum Aktualisieren."
+    },
+    {
+     "es": "El companion en la compu ocupa toda la pantalla, sin franjas vacías a los costados.",
+     "en": "On a computer, the companion now fills the whole screen, without empty bands on the sides.",
+     "de": "Am Computer füllt der Companion jetzt den ganzen Bildschirm aus, ohne leere Streifen an den Seiten."
+    },
+    {
+     "es": "Las criaturas ya no entran a las zonas seguras (Naufragio, Casa del muelle, Ciudad): persiguiendo, las rodean por el borde.",
+     "en": "Creatures no longer walk into safe zones (Shipwreck, Dock House, City): when chasing, they go around the edge.",
+     "de": "Kreaturen betreten keine sicheren Zonen mehr (Shipwreck, Dock House, City): Bei der Verfolgung laufen sie außen herum."
+    },
+    {
+     "es": "En una zona segura la vida y el maná se recuperan un 80% más rápido.",
+     "en": "Health and mana now regenerate 80% faster inside a safe zone.",
+     "de": "In einer sicheren Zone regenerieren sich Leben und Mana jetzt 80 % schneller."
+    },
+    {
+     "es": "El ataque básico sale apenas se llega al enemigo, sin esperar antes el tiempo de un golpe.",
+     "en": "The basic attack now lands as soon as the enemy is in reach, with no wait of one swing beforehand.",
+     "de": "Der Standardangriff trifft jetzt, sobald der Gegner in Reichweite ist, ohne vorher eine Schlagdauer abzuwarten."
+    },
+    {
+     "es": "El alcance cuerpo a cuerpo se mide hasta lo que se ve de la criatura, con medio metro más de margen: ya no hace falta pegarse a ella.",
+     "en": "Melee reach is now measured to the visible edge of the creature, plus half a meter, so there is no need to stand right on top of it.",
+     "de": "Die Nahkampfreichweite zählt jetzt bis zum sichtbaren Rand der Kreatur, plus einen halben Meter: Niemand muss mehr direkt an ihr kleben."
+    },
+    {
+     "es": "La tumba queda 10 minutos después de reaparecer, o hasta la siguiente muerte.",
+     "en": "The tomb now stays for 10 minutes after respawning, or until the next death.",
+     "de": "Das Grab bleibt nach dem Wiederbeleben 10 Minuten stehen oder bis zum nächsten Tod."
+    },
+    {
+     "es": "En la misión Matriarca, Lobbe explica cómo pelea la Araña matriarca y lo recuerda al pasar mientras la misión sigue activa.",
+     "en": "In the Matriarch quest, Lobbe now explains how the Spider Matriarch fights, and brings it up in passing while the quest is active.",
+     "de": "In der Quest Matriarch erklärt Lobbe jetzt, wie die Spider Matriarch kämpft, und erinnert im Vorbeigehen daran, solange die Quest läuft."
+    },
+    {
+     "es": "Corregido: Lobbe atravesaba el poste de su puesto en la Ciudad. Ahora está un poco más adelante, junto al camino.",
+     "en": "Fixed: Lobbe stood through the post of her stall in the City. She now stands a little further out, by the road.",
+     "de": "Behoben: Lobbe stand mitten im Pfosten ihres Stands in der City. Jetzt steht sie etwas weiter vorne, direkt am Weg."
+    },
+    {
+     "es": "Los mensajes entre amigos usan un sobre dorado nuevo en la lista, la pestaña del chat, el título y los avisos; los sin leer van en un círculo naranja.",
+     "en": "Friend messages now use a new golden envelope in the list, the chat tab, the title and the alerts, with unread ones counted in an orange circle.",
+     "de": "Nachrichten unter Freunden zeigen jetzt einen neuen goldenen Umschlag in der Liste, im Chat-Tab, im Titel und in den Hinweisen; Ungelesenes zählt ein orangefarbener Kreis."
+    }
+   ],
+   "removed": [
+    {
+     "es": "En la selección de personaje, el menú de cada amigo ya no ofrece enviar un mensaje, que ahí no se podía usar.",
+     "en": "On character selection, the friend menu no longer offers sending a message, which could not be used there.",
+     "de": "In der Charakterauswahl bietet das Freundesmenü keine Nachricht mehr an, die sich dort ohnehin nicht senden ließ."
+    }
+   ]
+  },
+  {
+   "version": "0.2.3.0",
    "build": 38,
    "commit": "261de33",
    "date": "2026-12-19T14:32:41Z",

@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 41,
+   "commit": "02acdc4",
+   "date": "2026-12-20T04:00:41Z",
+   "sources": {
+    "2026-12-20-servidor-direccion-y-log.json": "dde28f8772bf"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Servidor dedicado: con public_address en server.cfg, la consola y status dan esa dirección para unirse, no la IP interna.",
+     "en": "Dedicated server: with public_address in server.cfg, the console and status now give that address for joining, not the internal IP.",
+     "de": "Dedizierter Server: Mit public_address in der server.cfg nennen Konsole und status diese Adresse zum Beitreten, nicht die interne IP."
+    },
+    {
+     "es": "Servidor oficial: los guardados que el servidor no pudo subir quedan en su registro, con el jugador y el motivo.",
+     "en": "Official server: saves the server could not upload are now written to its log, with the player and the reason.",
+     "de": "Offizieller Server: Speicherstände, die der Server nicht hochladen konnte, stehen jetzt mit Spieler und Grund im Log."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 40,
    "commit": "0c24a8d",
    "date": "2026-12-20T03:26:12Z",

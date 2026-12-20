@@ -4,6 +4,60 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 45,
+   "commit": "2a02f2e",
+   "date": "2026-12-20T15:03:29Z",
+   "sources": {
+    "2026-12-20-combate-y-nivel.json": "7b0a400c5353"
+   },
+   "added": [
+    {
+     "es": "Indicador de combate: al entrar en pelea aparecen espadas cruzadas rojas debajo de la brújula y un halo rojo en el retrato.",
+     "en": "Combat indicator: entering a fight shows red crossed swords below the compass and a red glow around the portrait.",
+     "de": "Kampfanzeige: Im Kampf erscheinen rote gekreuzte Schwerter unter dem Kompass und ein roter Schein um das Porträt."
+    },
+    {
+     "es": "Al subir de nivel aparece un cartel arriba al centro con el nivel nuevo, junto con la columna de luz.",
+     "en": "Leveling up now shows a banner at the top of the screen with the new level, along with the column of light.",
+     "de": "Beim Stufenaufstieg erscheint oben in der Mitte ein Banner mit der neuen Stufe, zusätzlich zur Lichtsäule."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Doble clic sobre una criatura saca las armas y la ataca.",
+     "en": "Double-clicking a creature now draws weapons and attacks it.",
+     "de": "Ein Doppelklick auf eine Kreatur zieht jetzt die Waffen und greift sie an."
+    },
+    {
+     "es": "Si una criatura ataca, el personaje saca las armas y, sin otro objetivo elegido, la selecciona para devolver el golpe.",
+     "en": "When a creature attacks, the character draws weapons and, with no other target selected, targets it to strike back.",
+     "de": "Greift eine Kreatur an, zieht die Figur die Waffen und wählt sie als Ziel, wenn kein anderes ausgewählt ist."
+    },
+    {
+     "es": "Corregido: saltar cortaba el camino del doble clic hacia un objeto, un NPC o una criatura.",
+     "en": "Fixed: jumping stopped the double-click walk to an object, NPC or creature.",
+     "de": "Behoben: Springen brach den Weg per Doppelklick zu einem Objekt, NPC oder einer Kreatur ab."
+    },
+    {
+     "es": "Corregido: la vida y el maná no volvían después del primer golpe al entrar, por ejemplo el regalo de Papá Noel.",
+     "en": "Fixed: health and mana did not regenerate after the first hit taken after logging in, such as Santa Claus's gift.",
+     "de": "Behoben: Leben und Mana regenerierten nach dem ersten Treffer nach dem Einloggen nicht, etwa durch das Geschenk von Santa Claus."
+    },
+    {
+     "es": "Corregido: al subir de nivel la vida no se llenaba.",
+     "en": "Fixed: health was not refilled on level up.",
+     "de": "Behoben: Beim Stufenaufstieg wurde das Leben nicht aufgefüllt."
+    },
+    {
+     "es": "Corregido: el launcher dejaba abrir el juego varias veces. Ahora Jugar trae al frente el que ya está abierto.",
+     "en": "Fixed: the launcher allowed opening the game several times. Play now brings the open game to the front.",
+     "de": "Behoben: Der Launcher ließ das Spiel mehrfach öffnen. Play holt jetzt das bereits offene Spiel nach vorne."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 42,
    "commit": "1f5c395",
    "date": "2026-12-20T13:27:34Z",

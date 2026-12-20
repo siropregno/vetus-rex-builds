@@ -4,6 +4,34 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 40,
+   "commit": "0c24a8d",
+   "date": "2026-12-20T03:26:12Z",
+   "sources": {
+    "2026-12-20-guardado-en-el-servidor.json": "9eb8a6f559c5"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "En el servidor oficial, ahora el servidor guarda los personajes. Mientras se juega ahí no se guardan desde otro lado (si se cae, se liberan a los 5 minutos).",
+     "en": "On the official server, the server now saves characters. While playing there they are not saved from anywhere else (if it goes down, they are freed after 5 minutes).",
+     "de": "Auf dem offiziellen Server speichert jetzt der Server die Charaktere. Solange dort gespielt wird, wird nirgendwo anders gespeichert (fällt er aus, nach 5 Minuten wieder frei)."
+    },
+    {
+     "es": "Si un GM cambia un personaje mientras se juega con él en el servidor oficial, el juego vuelve al menú con un aviso y al volver a entrar trae los cambios.",
+     "en": "If a GM changes a character while it is being played on the official server, the game returns to the menu with a notice, and the changes are there on rejoining.",
+     "de": "Ändert ein GM einen Charakter, während damit auf dem offiziellen Server gespielt wird, geht das Spiel mit einem Hinweis zurück ins Menü; beim Wiederbeitritt sind die Änderungen da."
+    },
+    {
+     "es": "Servidor dedicado: si server.cfg tiene un error de formato, la consola y el registro avisan en qué línea y opción, y el registro se escribe igual.",
+     "en": "Dedicated server: if server.cfg has a formatting error, the console and the log now name the line and setting, and the log is still written.",
+     "de": "Dedizierter Server: Hat die server.cfg einen Formatfehler, nennen Konsole und Log jetzt Zeile und Einstellung, und das Log wird trotzdem geschrieben."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 39,
    "commit": "20de697",
    "date": "2026-12-19T22:08:27Z",

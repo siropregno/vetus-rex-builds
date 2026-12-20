@@ -4,6 +4,24 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 46,
+   "commit": "13df7e7",
+   "date": "2026-12-20T18:34:53Z",
+   "sources": {
+    "2026-12-20-atacado-solo-desenvaina.json": "6f643f6bcc67"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Si una criatura ataca, el personaje solo saca las armas: ya no la elige como objetivo ni le pega por su cuenta.",
+     "en": "When a creature attacks, the character now only draws weapons and no longer targets it or hits back on its own.",
+     "de": "Greift eine Kreatur an, zieht die Figur nur noch die Waffen, ohne die Kreatur als Ziel zu wählen oder von selbst zurückzuschlagen."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 45,
    "commit": "2a02f2e",
    "date": "2026-12-20T15:03:29Z",

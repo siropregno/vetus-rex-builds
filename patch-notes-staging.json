@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 42,
+   "commit": "1f5c395",
+   "date": "2026-12-20T13:27:34Z",
+   "sources": {
+    "2026-12-20-intercambio-servidor.json": "98cd1115fabd"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "En el servidor oficial, un comercio queda guardado para los dos jugadores a la vez antes de completarse: cerrar el juego justo después ya no pierde ni duplica nada.",
+     "en": "On the official server, a trade is now saved for both players at once before it completes: closing the game right after no longer loses or duplicates anything.",
+     "de": "Auf dem offiziellen Server wird ein Handel jetzt für beide Spieler gleichzeitig gespeichert, bevor er abgeschlossen ist: Wer direkt danach das Spiel schließt, verliert oder verdoppelt nichts mehr."
+    },
+    {
+     "es": "Si el servidor oficial no puede guardar un comercio, lo cancela y cada uno recupera lo que ofrecía.",
+     "en": "If the official server cannot save a trade, it cancels it and both players get back what they offered.",
+     "de": "Kann der offizielle Server einen Handel nicht speichern, bricht er ihn ab, und beide erhalten ihr Angebot zurück."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 41,
    "commit": "02acdc4",
    "date": "2026-12-20T04:00:41Z",

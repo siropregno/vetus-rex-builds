@@ -4,6 +4,182 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 53,
+   "commit": "faa0149",
+   "date": "2026-12-21T21:02:39Z",
+   "sources": {
+    "2026-12-20-aranas-se-frenan-afuera.json": "16e3d159dba0",
+    "2026-12-20-atacado-sin-desenvainar.json": "cbc851b371b9",
+    "2026-12-20-grupos-y-votacion.json": "d0a4f44ac9f5"
+   },
+   "added": [
+    {
+     "es": "En el chat, Alt + flecha arriba y Alt + flecha abajo traen los comandos escritos antes, también los que dieron error.",
+     "en": "In the chat, Alt + Up and Alt + Down bring back previously typed commands, including ones that failed.",
+     "de": "Im Chat holen Alt + Pfeil nach oben und Alt + Pfeil nach unten früher eingegebene Befehle zurück, auch fehlgeschlagene."
+    },
+    {
+     "es": "Filtro antispam en el chat y los susurros: hasta 10 mensajes cada 10 segundos, y el mismo mensaje no se puede repetir durante un minuto.",
+     "en": "Spam filter in chat and whispers: up to 10 messages every 10 seconds, and the same message can't be repeated for a minute.",
+     "de": "Spamfilter für Chat und Flüstern: höchstens 10 Nachrichten in 10 Sekunden, und dieselbe Nachricht lässt sich eine Minute lang nicht wiederholen."
+    },
+    {
+     "es": "El menú de Esc tiene un botón Wiki que abre la wiki del juego en el navegador.",
+     "en": "The Esc menu has a Wiki button that opens the game's wiki in the browser.",
+     "de": "Das Esc-Menü hat eine Schaltfläche Wiki, die das Wiki des Spiels im Browser öffnet."
+    },
+    {
+     "es": "Los mobs que pide una misión activa llevan una marca al lado de la barra de vida: espadas si hay que matarlos, una bolsita si sueltan algo que hay que juntar.",
+     "en": "Mobs needed by an active quest now show a mark next to their health bar: crossed swords if they must be killed, a small pouch if they drop something to collect.",
+     "de": "Mobs für eine aktive Quest tragen ein Zeichen neben der Lebensleiste: gekreuzte Schwerter zum Besiegen, ein Beutel, wenn sie etwas zum Sammeln fallen lassen."
+    },
+    {
+     "es": "Grupos a pedido: se invita con click derecho sobre otro jugador, con /invite o desde la ventana de amigos, y el otro acepta o rechaza.",
+     "en": "Groups on request: invite with a right click on another player, with /invite or from the friends window, and they accept or decline.",
+     "de": "Gruppen auf Anfrage: Einladung per Rechtsklick auf einen anderen Spieler, mit /invite oder im Freundesfenster; die andere Person nimmt an oder lehnt ab."
+    },
+    {
+     "es": "Desde el menú de un compañero, el líder puede pasarle el liderazgo o expulsarlo del grupo (o /kick), y cualquiera puede salir (menú o /leave).",
+     "en": "From a member's menu, the leader can hand them the leadership or remove them from the group (or /kick), and anyone can leave (menu or /leave).",
+     "de": "Über das Menü eines Mitglieds kann die Gruppenleitung die Leitung übergeben oder das Mitglied entfernen (auch /kick), und alle können die Gruppe verlassen (Menü oder /leave)."
+    },
+    {
+     "es": "Rueda de señales: manteniendo la tecla de ping (G) se elige Peligro, En camino o Ayuda con el mouse, y la señal queda donde se apretó.",
+     "en": "Signal wheel: holding the ping key (G) lets the mouse pick Danger, On my way or Help, and the signal lands where the key was pressed.",
+     "de": "Signalrad: Wer die Ping-Taste (G) gedrückt hält, wählt mit der Maus Danger, On my way oder Help; das Signal landet dort, wo die Taste gedrückt wurde."
+    },
+    {
+     "es": "Marcas para el grupo: triángulo rojo, círculo amarillo y seis más, sobre criaturas o compañeros (click derecho, Marcar… o U). Todo el grupo las ve encima.",
+     "en": "Group marks: red triangle, yellow circle and six more, on creatures or group members (right click, Mark... or U). The whole group sees them overhead.",
+     "de": "Gruppenmarkierungen: Red triangle, Yellow circle und sechs weitere, auf Kreaturen oder Gruppenmitgliedern (Rechtsklick, Mark... oder U). Die ganze Gruppe sieht sie darüber."
+    },
+    {
+     "es": "Quien pasa 15 minutos sin tocar nada sale de la partida, con un aviso un minuto antes. En un servidor propio se cambia con afk_minutes.",
+     "en": "Anyone who touches nothing for 15 minutes now leaves the game, with a warning a minute before. On a private server, afk_minutes changes it.",
+     "de": "Wer 15 Minuten lang nichts anrührt, verlässt jetzt das Spiel, mit einer Warnung eine Minute vorher. Auf einem eigenen Server lässt sich das mit afk_minutes ändern."
+    },
+    {
+     "es": "Entrar a la mazmorra se vota: si todos dicen que sí en 15 segundos se entra; si alguien dice que no o no vota a tiempo, no se entra.",
+     "en": "Entering the dungeon is now put to a vote: if everyone says yes within 15 seconds the group goes in; one no or a missing vote keeps everyone out.",
+     "de": "Über das Betreten des Dungeons wird jetzt abgestimmt: Sagen alle innerhalb von 15 Sekunden Ja, geht es hinein; ein Nein oder eine fehlende Stimme hält alle draußen."
+    },
+    {
+     "es": "Sonidos nuevos: un libro al abrir y cerrar el Atlas, los logros, la guía, las habilidades y la ventana de los NPC, y monedas al comprar o vender (más fuerte cuanto más oro).",
+     "en": "New sounds: a book opening and closing for the Atlas, achievements, guide, skills and NPC windows, and coins when buying or selling (louder the more gold changes hands).",
+     "de": "Neue Sounds: ein Buch beim Öffnen und Schließen von Atlas, Erfolgen, Leitfaden, Fertigkeiten und NPC-Fenstern sowie Münzen beim Kaufen und Verkaufen (je mehr Gold, desto kräftiger)."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Corregido: la Araña de fuego, la Araña matriarca y las arañas élite se frenaban con el cuerpo metido en el del personaje. Ahora se paran a su lado y muerden desde ahí.",
+     "en": "Fixed: the Fire Spider, the Spider Matriarch and elite spiders stopped with their bodies inside the character. They now stop beside it and bite from there.",
+     "de": "Behoben: Fire Spider, Spider Matriarch und Elite-Spinnen blieben mit ihrem Körper im Charakter stehen. Jetzt halten sie daneben an und beißen von dort."
+    },
+    {
+     "es": "Si una criatura ataca, el personaje ya no saca las armas solo: como antes, se sacan con Ctrl, con doble clic o al usar un poder.",
+     "en": "When a creature attacks, the character no longer draws weapons on its own: as before, they come out with Ctrl, a double click or a power.",
+     "de": "Greift eine Kreatur an, zieht die Figur die Waffen nicht mehr von selbst: Wie früher geschieht das mit Strg, per Doppelklick oder beim Einsatz einer Kraft."
+    },
+    {
+     "es": "No se puede retar a duelo si el círculo del duelo tocaría una zona segura, aunque sea en parte.",
+     "en": "A duel can no longer be started if any part of the duel circle would fall inside a safe zone.",
+     "de": "Ein Duell lässt sich nicht mehr beginnen, wenn der Duellkreis auch nur teilweise in einer sicheren Zone läge."
+    },
+    {
+     "es": "Al empezar o terminar un duelo ya no se restablecen la vida, el maná ni las recargas de poderes y pociones: cada uno queda como estaba.",
+     "en": "Starting or ending a duel no longer restores health, mana or power and potion cooldowns: everything stays as it was.",
+     "de": "Beginn und Ende eines Duells stellen Leben, Mana und die Abklingzeiten von Kräften und Tränken nicht mehr her: Alles bleibt, wie es war."
+    },
+    {
+     "es": "Los materiales para recolectar ya no aparecen dentro de las zonas seguras.",
+     "en": "Gatherable materials no longer appear inside safe zones.",
+     "de": "Sammelbare Materialien erscheinen nicht mehr in sicheren Zonen."
+    },
+    {
+     "es": "Los sacos de huevos de la Araña matriarca muestran su barra de vida todo el tiempo, sin nombre.",
+     "en": "The Spider Matriarch's egg sacs now always show their health bar, without a name.",
+     "de": "Die Eiersäcke der Spider Matriarch zeigen jetzt ständig ihren Lebensbalken, ohne Namen."
+    },
+    {
+     "es": "Las crías que salen de los sacos de huevos van directo a por quien pelea con la Araña matriarca, aunque esté lejos.",
+     "en": "Hatchlings from the egg sacs now go straight for whoever is fighting the Spider Matriarch, even from far away.",
+     "de": "Die Jungen aus den Eiersäcken stürzen sich jetzt direkt auf alle, die gegen die Spider Matriarch kämpfen, auch aus der Ferne."
+    },
+    {
+     "es": "Al entregar la última misión de una cadena, la ventana del NPC vuelve a su saludo en vez de dejar el texto de la misión.",
+     "en": "Turning in the last quest of a chain now takes the NPC window back to its greeting instead of leaving the quest text up.",
+     "de": "Nach Abgabe der letzten Quest einer Questreihe zeigt das NPC-Fenster wieder die Begrüßung statt des Questtextes."
+    },
+    {
+     "es": "Corregido: al volver a entrar después de salir dentro de una casa, se aparecía en el techo.",
+     "en": "Fixed: logging back in after leaving inside a house put the character on the roof.",
+     "de": "Behoben: Wer sich in einem Haus ausgeloggt hatte, stand beim erneuten Einloggen auf dem Dach."
+    },
+    {
+     "es": "Tab solo cambia entre las criaturas que se ven en pantalla: no elige las que quedan fuera de cuadro o tapadas por paredes o árboles.",
+     "en": "Tab now only cycles through creatures visible on screen: none off-screen or hidden behind walls or trees.",
+     "de": "Tab wechselt nur noch zwischen Kreaturen, die auf dem Bildschirm zu sehen sind, nicht zu solchen außerhalb des Bildes oder hinter Wänden und Bäumen."
+    },
+    {
+     "es": "Lo que dicen los NPC al pasar se lee sobre un fondo oscuro y queda en el historial del chat (si el globo estaba a la vista).",
+     "en": "What NPCs say in passing now sits on a dark background and stays in the chat history (if the bubble was in view).",
+     "de": "Was NPCs im Vorbeigehen sagen, steht jetzt auf dunklem Hintergrund und bleibt im Chatverlauf (wenn die Sprechblase zu sehen war)."
+    },
+    {
+     "es": "Corregido: después de entregarle su misión, Lobbe no respondía al hablarle. Ahora saluda, como cualquier NPC con saludo.",
+     "en": "Fixed: after her quest was turned in, Lobbe did not respond when spoken to. She now greets, like any NPC with a greeting.",
+     "de": "Behoben: Nach der Abgabe ihrer Quest reagierte Lobbe nicht mehr auf Ansprache. Jetzt grüßt sie wie jeder NPC mit Begrüßung."
+    },
+    {
+     "es": "Corregido: una criatura que peleaba con alguien a unos 11 m dejaba de perseguirlo y se ponía a pasear; la Araña de fuego le tiraba el Estallido de brasas desde ahí.",
+     "en": "Fixed: a creature fighting someone about 11 m away stopped chasing and wandered off; the Fire Spider cast Ember Burst from there.",
+     "de": "Behoben: Eine Kreatur, die mit jemandem in etwa 11 m Entfernung kämpfte, verfolgte ihn nicht mehr und lief umher; die Fire Spider wirkte von dort aus Ember Burst."
+    },
+    {
+     "es": "Corregido: después de un aturdimiento largo, una criatura podía volver a su lugar con la vida llena apenas volvía a perseguir.",
+     "en": "Fixed: after a long stun, a creature could walk back to its spot with full health as soon as it started chasing again.",
+     "de": "Behoben: Nach einer langen Betäubung konnte eine Kreatur mit voller Gesundheit an ihren Platz zurückkehren, sobald sie wieder verfolgte."
+    },
+    {
+     "es": "El Estallido de brasas de la Araña de fuego llega hasta 10 m (antes 12), lo mismo que ve.",
+     "en": "The Fire Spider's Ember Burst now reaches 10 m (was 12), as far as it can see.",
+     "de": "Ember Burst der Fire Spider reicht jetzt 10 m weit (vorher 12), so weit, wie sie sieht."
+    },
+    {
+     "es": "El ping común sale al soltar la tecla, no al apretarla.",
+     "en": "The regular ping now goes out when the key is released, not when it is pressed.",
+     "de": "Der normale Ping wird jetzt beim Loslassen der Taste gesetzt, nicht beim Drücken."
+    },
+    {
+     "es": "Estar en la misma partida ya no arma grupo: el marco de grupo, el marcador de grupo, los pings y los compañeros en el mapa y la brújula son solo del grupo.",
+     "en": "Being in the same game no longer makes a group: the group frames, the group marker, pings and companions on the map and compass are for the group only.",
+     "de": "Im selben Spiel zu sein bildet keine Gruppe mehr: Gruppenrahmen, Gruppenmarkierung, Pings und Gefährten auf Karte und Kompass gelten nur noch für die Gruppe."
+    },
+    {
+     "es": "El grupo se desarma al cerrar sesión: al volver a entrar no se está en ninguno.",
+     "en": "Groups now break up on logout: after logging back in nobody is in a group.",
+     "de": "Gruppen lösen sich beim Abmelden auf: Nach dem erneuten Anmelden ist niemand in einer Gruppe."
+    },
+    {
+     "es": "Entrar a una partida por la invitación de un amigo también mete en su grupo.",
+     "en": "Joining a game through a friend's invitation also puts the player in that friend's group.",
+     "de": "Wer über die Einladung eines Freundes einem Spiel beitritt, landet auch in dessen Gruppe."
+    },
+    {
+     "es": "Íconos nuevos en los pings (espadas en el de enemigo, una persona en el de NPC), en las misiones del mapa y la brújula, en el aviso de combate y en el sello de élite.",
+     "en": "New icons for pings (swords on enemies, a figure on NPCs), for quests on the map and compass, for the combat indicator and for the elite seal.",
+     "de": "Neue Symbole für Pings (Schwerter bei Gegnern, eine Figur bei NPCs), für Quests auf Karte und Kompass, für die Kampfanzeige und für das Elite-Siegel."
+    },
+    {
+     "es": "El ping de enemigo suena a espada desenvainada, igual que la señal de Peligro.",
+     "en": "The enemy ping now sounds like a sword being drawn, same as the Danger signal.",
+     "de": "Der Gegner-Ping klingt jetzt nach gezogenem Schwert, genau wie das Signal Danger."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 47,
    "commit": "559c2a0",
    "date": "2026-12-21T01:04:12Z",

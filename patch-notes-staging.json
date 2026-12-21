@@ -4,6 +4,24 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 47,
+   "commit": "559c2a0",
+   "date": "2026-12-21T01:04:12Z",
+   "sources": {
+    "2026-12-20-colision-aranas-y-texturas.json": "e323236cb55c"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "La caja de colisiones de las arañas ha sido mejorada para reflejar mejor su tamaño real.",
+     "en": "The hitbox of the spiders has been improved to better reflect their actual size.",
+     "de": "Die Trefferbox der Spinnen wurde verbessert, um ihren tatsächlichen Größe besser widerzuspiegeln."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 46,
    "commit": "13df7e7",
    "date": "2026-12-20T18:34:53Z",

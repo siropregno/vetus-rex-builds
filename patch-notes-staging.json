@@ -4,6 +4,116 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 54,
+   "commit": "e3a17b6",
+   "date": "2026-12-24T02:17:17Z",
+   "sources": {
+    "2026-12-21-ping-sobre-npc.json": "cdbca3c2af16",
+    "2026-12-22-mobs-de-lejos-y-buff.json": "644c8c7715a4"
+   },
+   "added": [
+    {
+     "es": "La mazmorra es una cueva nueva: después de la primera sala, una escalera lleva a otra más. Ahora hay 10 Arañas de fuego (antes 5).",
+     "en": "The dungeon is a new cave: past the first hall, a staircase leads up to a second one. There are now 10 Fire Spiders (was 5).",
+     "de": "Das Dungeon ist jetzt eine neue Höhle: Hinter der ersten Halle führt eine Treppe in eine zweite. Dort leben 10 Fire Spiders (vorher 5)."
+    },
+    {
+     "es": "Las Arañas de fuego pueden soltar la Espada de Fuego y el Arco de Fuego, dos armas épicas de nivel 10.",
+     "en": "Fire Spiders can drop the Sword of Fire and the Bow of Fire, two epic level 10 weapons.",
+     "de": "Fire Spiders können Sword of Fire und Bow of Fire fallen lassen, zwei epische Waffen der Stufe 10."
+    },
+    {
+     "es": "Duelos con apuesta: al retar se elige cuánto oro pone cada uno (0 para no apostar) y el que gana se lo lleva. Sin oro suficiente, el reto no se envía.",
+     "en": "Duels with a bet: the challenger picks how much gold each side puts in (0 for no bet) and the winner takes it. Without enough gold, the challenge is not sent.",
+     "de": "Duelle mit Einsatz: Beim Herausfordern wird festgelegt, wie viel Gold beide setzen (0 für keinen Einsatz). Der Sieger bekommt es. Reicht das Gold nicht, geht keine Herausforderung raus."
+    },
+    {
+     "es": "El líder del grupo lleva una corona al lado del nombre. La ven los miembros de su grupo.",
+     "en": "The group leader wears a crown next to their name. Their group members can see it.",
+     "de": "Die Gruppenleitung trägt eine Krone neben dem Namen. Die Gruppenmitglieder können sie sehen."
+    },
+    {
+     "es": "Ranking de duelos en la web: cuenta los duelos ganados en el servidor oficial. Ahí, irse de la partida en plena pelea es perder.",
+     "en": "Duel ranking on the website: it counts the duels won on the official server. There, leaving the game mid-fight is a loss.",
+     "de": "Duell-Rangliste auf der Website: Gezählt werden gewonnene Duelle auf dem offiziellen Server. Wer dort mitten im Kampf das Spiel verlässt, verliert."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Corregido: el ping sobre un NPC flotaba lejos de su nombre. Ahora va justo arriba y solo sube si el NPC dice una frase.",
+     "en": "Fixed: a ping on an NPC floated far above its name. It now sits right above it and only moves up while the NPC is saying something.",
+     "de": "Behoben: Ein Ping auf einem NPC schwebte weit über dessen Namen. Jetzt sitzt er direkt darüber und rückt nur nach oben, solange der NPC etwas sagt."
+    },
+    {
+     "es": "Las marcas de grupo sobre un compañero van justo arriba de su nombre, no flotando más arriba.",
+     "en": "Group marks on a party member now sit right above their name instead of floating higher up.",
+     "de": "Gruppenmarkierungen auf einem Gruppenmitglied sitzen jetzt direkt über dessen Namen statt weiter oben zu schweben."
+    },
+    {
+     "es": "El Nido de arañas se mudó: la Araña matriarca, sus arañas y sus huevos están ahora en la orilla baja del río, al norte del Bosque infestado.",
+     "en": "The Spider Nest has moved: the Spider Matriarch, her spiders and her eggs are now on the low river bank, north of the Infested Forest.",
+     "de": "Das Spider Nest ist umgezogen: Spider Matriarch, ihre Spinnen und ihre Eier sind jetzt am flachen Flussufer im Norden des Infested Forest."
+    },
+    {
+     "es": "Si la Araña matriarca sale de combate, sus huevos y las arañas que invocó desaparecen.",
+     "en": "When the Spider Matriarch leaves combat, her eggs and the spiders she summoned disappear.",
+     "de": "Wenn Spider Matriarch den Kampf verlässt, verschwinden ihre Eier und die herbeigerufenen Spinnen."
+    },
+    {
+     "es": "En línea, solo el grupo de quien usa el portal vota y entra a la mazmorra. El resto de la partida sigue en el mundo, y sin grupo se entra a solas.",
+     "en": "Online, only the group of whoever uses the portal votes and enters the dungeon. Everyone else stays in the world; without a group, it is entered alone.",
+     "de": "Online stimmt nur die Gruppe der Person ab, die das Portal benutzt, und nur sie betritt das Dungeon. Ohne Gruppe geht es allein hinein."
+    },
+    {
+     "es": "Quien se une a una partida aparece siempre en el mundo, aunque haya gente en la mazmorra.",
+     "en": "Anyone joining a game always starts in the world, even if others are in the dungeon.",
+     "de": "Wer einem Spiel beitritt, startet immer in der Welt, auch wenn andere gerade im Dungeon sind."
+    },
+    {
+     "es": "La Espada y el Arco de Redención tienen un modelo nuevo, hecho de patas de araña y telaraña.",
+     "en": "The Sword of Redemption and the Bow of Redemption have a new look, made of spider legs and webs.",
+     "de": "Sword of Redemption und Bow of Redemption sehen neu aus: aus Spinnenbeinen und Spinnweben."
+    },
+    {
+     "es": "Las criaturas se ven desde mucho más lejos: a 100 m con calidad Baja o Media y a 260 m con Alta (antes, 30 m).",
+     "en": "Creatures can be seen from much farther away: 100 m on Low or Medium quality and 260 m on High (was 30 m).",
+     "de": "Kreaturen sind aus viel größerer Entfernung zu sehen: 100 m bei niedriger oder mittlerer Qualität, 260 m bei hoher (vorher 30 m)."
+    },
+    {
+     "es": "El Pombero tiene texturas nuevas y otro movimiento de ataque.",
+     "en": "The Pombero has new textures and a new attack move.",
+     "de": "Der Pombero hat neue Texturen und eine neue Angriffsbewegung."
+    },
+    {
+     "es": "Corregido: al empezar una pelea con un buff, el personaje sacaba las armas pero no atacaba. Ahora ataca al enemigo seleccionado.",
+     "en": "Fixed: starting a fight with a buff drew the weapons but did not attack. The character now attacks the selected enemy.",
+     "de": "Behoben: Wer einen Kampf mit einem Buff begann, zog die Waffen, griff aber nicht an. Jetzt wird der ausgewählte Gegner angegriffen."
+    },
+    {
+     "es": "Las armas largas guardadas (lanzas, báculos, arcos, la guadaña y el remo) y el martillo van más abajo en la espalda, y ya no atraviesan la armadura.",
+     "en": "Long sheathed weapons (spears, staves, bows, the scythe and the paddle) and the hammer now sit lower on the back and no longer cut through the armor.",
+     "de": "Lange weggesteckte Waffen (Speere, Stäbe, Bögen, Sense und Paddel) und der Hammer sitzen jetzt tiefer auf dem Rücken und ragen nicht mehr in die Rüstung."
+    },
+    {
+     "es": "Las criaturas ya no entran al agua: persiguen hasta la orilla y, si no alcanzan a nadie en 4 segundos, vuelven a su lugar y se curan.",
+     "en": "Creatures no longer enter the water: they chase up to the shore and, if they reach no one within 4 seconds, go back to their spot and heal.",
+     "de": "Kreaturen gehen nicht mehr ins Wasser: Sie jagen bis ans Ufer. Erreichen sie dort 4 Sekunden lang niemanden, kehren sie zurück und heilen sich."
+    },
+    {
+     "es": "Las criaturas rodean árboles y rocas al perseguir. Antes, con un tronco en el medio, se trababan, volvían a su lugar y se curaban.",
+     "en": "Creatures now go around trees and rocks when chasing. Before, a trunk in the way made them get stuck, walk back to their spot and heal.",
+     "de": "Kreaturen laufen bei der Verfolgung um Bäume und Felsen herum. Bisher blieben sie an Stämmen hängen, kehrten um und heilten sich."
+    },
+    {
+     "es": "Corregido: algunas criaturas aparecían o paseaban con el cuerpo sobre el agua.",
+     "en": "Fixed: some creatures appeared or wandered with their body over the water.",
+     "de": "Behoben: Einige Kreaturen tauchten im Wasser auf oder liefen halb darüber."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 53,
    "commit": "faa0149",
    "date": "2026-12-21T21:02:39Z",

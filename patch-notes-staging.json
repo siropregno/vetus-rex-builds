@@ -4,6 +4,55 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 55,
+   "commit": "0251291",
+   "date": "2026-12-24T04:44:55Z",
+   "sources": {
+    "2026-12-23-minerales-camino-del-muelle.json": "e1cdc57da3e4"
+   },
+   "added": [
+    {
+     "es": "Piedras de mineral, dos de cada una: Mineral de bronce en el Camino del muelle, de hierro en el Bosque infestado y de acero en el Nido de arañas.",
+     "en": "Ore rocks to gather, two of each: Bronze Ore on the Dock Road, Iron Ore in the Infested Forest and Steel Ore in the Spider Nest.",
+     "de": "Erzfelsen zum Sammeln, je zwei: Bronze Ore an der Dock Road, Iron Ore im Infested Forest und Steel Ore im Spider Nest."
+    },
+    {
+     "es": "Las piedras de mineral son sólidas: ni los personajes ni las criaturas las atraviesan.",
+     "en": "Ore rocks are solid: neither characters nor creatures walk through them.",
+     "de": "Erzfelsen sind fest: Weder Figuren noch Kreaturen laufen durch sie hindurch."
+    },
+    {
+     "es": "Nueva pestaña de fabricación, Minería: cada mineral se funde en un trozo de su metal (bronce, hierro o acero) en 30 s.",
+     "en": "New crafting tab, Mining: each ore smelts into one Bronze Scrap, Iron Scrap or Steel Scrap in 30 s.",
+     "de": "Neuer Herstellungsreiter Mining: Jedes Erz wird in 30 s zu einem Bronze Scrap, Iron Scrap oder Steel Scrap geschmolzen."
+    }
+   ],
+   "modified": [
+    {
+     "es": "El Atlas y los logros Explorador del Camino del muelle, el Bosque infestado y el Nido de arañas suman el mineral de su zona. Quien ya tenía uno lo conserva.",
+     "en": "The Atlas and the Explorer achievements for the Dock Road, the Infested Forest and the Spider Nest now include the ore of each zone. Achievements already earned are kept.",
+     "de": "Der Atlas und die Explorer-Erfolge für Dock Road, Infested Forest und Spider Nest umfassen jetzt das Erz der jeweiligen Zone. Bereits erhaltene Erfolge bleiben erhalten."
+    },
+    {
+     "es": "El regalo de Papá Noel sale envuelto en uno de tres papeles al azar y ya no tiene ese brillo blanco.",
+     "en": "Santa's gift now comes in one of three random wrappings and no longer has a white shine.",
+     "de": "Santa's gift kommt jetzt in einer von drei zufälligen Verpackungen und glänzt nicht mehr weiß."
+    },
+    {
+     "es": "El regalo de Papá Noel ya no tiene el cartel \"Abrir\" encima: con el mouse se ve su nombre, y en el piso brilla como los materiales.",
+     "en": "Santa's gift no longer has a floating \"Open\" sign: hovering it shows its name, and on the ground it sparkles like gatherable materials.",
+     "de": "Santa's gift hat kein schwebendes \"Open\"-Schild mehr: Mit der Maus darüber erscheint sein Name, und am Boden funkelt es wie sammelbare Materialien."
+    },
+    {
+     "es": "Las armas que brillan echan todas sus chispas siempre, quietas o en movimiento (antes, ninguna quietas y pocas al caminar).",
+     "en": "Glowing weapons now give off all their sparks at all times, standing still or moving (before: none when still, few when walking).",
+     "de": "Leuchtende Waffen sprühen jetzt immer alle ihre Funken, im Stand wie in Bewegung (vorher im Stand keine und beim Gehen nur wenige)."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 54,
    "commit": "e3a17b6",
    "date": "2026-12-24T02:17:17Z",

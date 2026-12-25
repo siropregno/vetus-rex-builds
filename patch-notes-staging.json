@@ -4,6 +4,101 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 56,
+   "commit": "c5aaa0b",
+   "date": "2026-12-25T21:26:24Z",
+   "sources": {
+    "2026-12-24-atlas-fichas-de-objetos.json": "854462540d0a",
+    "2026-12-24-carga-golpe-y-equipo.json": "b621939b2a17",
+    "2026-12-25-combate-misiones-y-sonidos.json": "e1fb3870d8a1"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Atlas: al pasar el mouse por un objeto ya descubierto, en las recompensas de una criatura o en los materiales de una zona, se abre su ficha.",
+     "en": "Atlas: hovering over a discovered item, in a creature's rewards or a zone's materials, now shows its details.",
+     "de": "Atlas: Fährt die Maus über einen entdeckten Gegenstand bei den Belohnungen einer Kreatur oder den Materialien einer Zone, erscheinen seine Details."
+    },
+    {
+     "es": "Corregido: al pasar el mouse por una criatura que se había movido, su nombre podía aparecer lejos de ella, sobre todo después de morir.",
+     "en": "Fixed: hovering over a creature that had moved could show its name away from it, mostly after dying.",
+     "de": "Behoben: Fuhr die Maus über eine Kreatur, die sich bewegt hatte, konnte ihr Name weit entfernt erscheinen, vor allem nach dem Tod."
+    },
+    {
+     "es": "Corregido: los nombres, las marcas y los pings se corrían de su lugar al girar la cámara.",
+     "en": "Fixed: names, marks and pings drifted out of place while turning the camera.",
+     "de": "Behoben: Namen, Markierungen und Pings verrutschten beim Drehen der Kamera."
+    },
+    {
+     "es": "Corregido: Embestida en una pendiente podía dejarte debajo del terreno o en el aire.",
+     "en": "Fixed: Charge on a slope could leave you under the terrain or in mid-air.",
+     "de": "Behoben: „Charge“ konnte dich an einem Hang unter dem Gelände oder in der Luft absetzen."
+    },
+    {
+     "es": "Corregido: al cambiar de objetivo en medio de un ataque básico, el golpe le pegaba al nuevo aunque estuviera lejos. Ahora va al objetivo con el que empezó.",
+     "en": "Fixed: switching targets in the middle of a basic attack made the hit land on the new one, even far away. It now lands on the target it started with.",
+     "de": "Behoben: Wechselte man mitten in einem Standardangriff das Ziel, traf der Schlag das neue, auch wenn es weit weg war. Jetzt trifft er das ursprüngliche Ziel."
+    },
+    {
+     "es": "Corregido: subir de nivel no llenaba todo el maná.",
+     "en": "Fixed: leveling up did not fill all your mana.",
+     "de": "Behoben: Ein Stufenaufstieg füllte das Mana nicht vollständig auf."
+    },
+    {
+     "es": "Corregido: cambiar una pieza de equipo por otra podía quitarte vida o maná.",
+     "en": "Fixed: swapping one piece of gear for another could cost you health or mana.",
+     "de": "Behoben: Der Austausch eines Ausrüstungsteils konnte dich Leben oder Mana kosten."
+    },
+    {
+     "es": "Nivo: los trozos de bronce ahora cuestan 20 de oro y los de hierro 36, y sus piezas de placas de bronce también subieron. Ya no se gana oro comprándole, forjando y vendiéndole.",
+     "en": "Nivo: bronze scraps now cost 20 gold and iron scraps 36, and his bronze plate pieces went up too. Buying from him, forging and selling back no longer makes gold.",
+     "de": "Nivo: Bronzestücke kosten jetzt 20 Gold und Eisenstücke 36, auch seine Bronzeplattenteile sind teurer. Kaufen, Schmieden und Zurückverkaufen bringt kein Gold mehr."
+    },
+    {
+     "es": "Corregido: el bono de Contraataque no se gastaba con Torbellino y sumaba a todos los golpes. Ahora vale para el primero.",
+     "en": "Fixed: the Counterattack bonus was never spent by Whirlwind and applied to every hit. It now applies to the first one.",
+     "de": "Behoben: Der Bonus von „Counterattack“ wurde von „Whirlwind“ nie verbraucht und galt für jeden Treffer. Jetzt gilt er für den ersten."
+    },
+    {
+     "es": "Corregido: cambiar de objetivo mientras lanzabas un poder lo mandaba al nuevo. Ahora va al objetivo con el que empezaste.",
+     "en": "Fixed: switching targets while casting sent the power to the new one. It now goes to the target you started with.",
+     "de": "Behoben: Wechselte man beim Wirken das Ziel, traf die Fähigkeit das neue. Jetzt trifft sie das Ziel, mit dem du begonnen hast."
+    },
+    {
+     "es": "Las bajas de las misiones cuentan en el momento. Antes tardaban 5 segundos y se perdían si salías antes.",
+     "en": "Quest kills now count right away. They used to take 5 seconds and were lost if you left before that.",
+     "de": "Für Quests besiegte Gegner zählen jetzt sofort. Vorher dauerte es 5 Sekunden, und wer früher ging, verlor sie."
+    },
+    {
+     "es": "Corregido: si te revivían justo mientras empezabas a reaparecer, igual te llevaba al punto de reaparición.",
+     "en": "Fixed: being revived just as you started to respawn still sent you to the respawn point.",
+     "de": "Behoben: Wurde man genau zu Beginn des Wiedererscheinens wiederbelebt, landete man trotzdem am Wiederbelebungspunkt."
+    },
+    {
+     "es": "El lobizón y el pombero ya no se ven como siluetas negras.",
+     "en": "The Lobizon and the Pombero no longer look like black silhouettes.",
+     "de": "Lobizon und Pombero sehen nicht mehr wie schwarze Silhouetten aus."
+    },
+    {
+     "es": "El emblema del pecho de la armadura del Rey viejo ya no está al revés.",
+     "en": "The emblem on the chest of the Old King armor is no longer mirrored.",
+     "de": "Das Emblem auf der Brust der Old-King-Rüstung ist nicht mehr spiegelverkehrt."
+    },
+    {
+     "es": "La ventana de Fabricación tiene el fondo casi opaco: se lee bien encima de otras ventanas.",
+     "en": "The Crafting window now has an almost solid background, so it reads well on top of other windows.",
+     "de": "Das Herstellungsfenster hat jetzt einen fast deckenden Hintergrund und ist auch über anderen Fenstern gut lesbar."
+    },
+    {
+     "es": "Los pasos y los sonidos de equipar y desequipar se oyen más fuerte.",
+     "en": "Footsteps and the sounds of equipping and unequipping gear are louder.",
+     "de": "Schritte sowie die Geräusche beim An- und Ablegen von Ausrüstung sind lauter."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 55,
    "commit": "0251291",
    "date": "2026-12-24T04:44:55Z",

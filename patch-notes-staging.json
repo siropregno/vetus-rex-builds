@@ -4,6 +4,24 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 58,
+   "commit": "b51cfa1",
+   "date": "2026-12-26T05:26:10Z",
+   "sources": {
+    "2026-12-26-launcher-actualizado.json": "1bef6a208c70"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Corregido: el launcher instalado no se actualizaba solo y seguía con el aspecto anterior.",
+     "en": "Fixed: the installed launcher did not update itself and kept its old look.",
+     "de": "Behoben: Der installierte Launcher aktualisierte sich nicht von selbst und behielt sein altes Aussehen."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 57,
    "commit": "862a9c6",
    "date": "2026-12-26T04:59:58Z",

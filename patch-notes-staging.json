@@ -4,6 +4,35 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 57,
+   "commit": "862a9c6",
+   "date": "2026-12-26T04:59:58Z",
+   "sources": {
+    "2026-12-25-pantalla-de-carga.json": "baa51d7d6eca"
+   },
+   "added": [
+    {
+     "es": "Reloj en el borde del minimapa con el tiempo jugado en la sesión. Al pasar el mouse por encima se ve la hora real.",
+     "en": "A clock on the edge of the minimap shows the time played this session. Hovering over it shows the real time.",
+     "de": "Eine Uhr am Rand der Minikarte zeigt die Spielzeit der aktuellen Sitzung. Beim Darüberfahren mit der Maus erscheint die echte Uhrzeit."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Nuevo aspecto de la interfaz en el juego y el launcher: ventanas de cuero, botones de piedra con letras amarillas, marcos dorados y el logo con más color.",
+     "en": "New interface look in the game and the launcher: leather windows, stone buttons with yellow lettering, golden frames and a more colorful logo.",
+     "de": "Neues Aussehen der Oberfläche im Spiel und im Launcher: Fenster aus Leder, Steinknöpfe mit gelber Schrift, goldene Rahmen und ein kräftigeres Logo."
+    },
+    {
+     "es": "Nueva pantalla de carga: el nombre de la zona, el avance real y un consejo de la guía con las teclas elegidas.",
+     "en": "New loading screen: the zone name, the actual progress and a tip from the guide with the chosen keys.",
+     "de": "Neuer Ladebildschirm: Name der Zone, tatsächlicher Fortschritt und ein Tipp aus dem Spielhandbuch mit den eingestellten Tasten."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 56,
    "commit": "c5aaa0b",
    "date": "2026-12-25T21:26:24Z",

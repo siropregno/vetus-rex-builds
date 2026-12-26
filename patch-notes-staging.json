@@ -4,6 +4,80 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 59,
+   "commit": "a233129",
+   "date": "2026-12-26T14:12:00Z",
+   "sources": {
+    "2026-12-25-sonido-reconexion-y-creditos.json": "419a2389d752"
+   },
+   "added": [
+    {
+     "es": "Adentro de la mazmorra los pasos, las criaturas y las habilidades suenan con eco, y ya no se oye el bosque de afuera.",
+     "en": "Inside the dungeon, footsteps, creatures and skills now echo, and the forest outside is no longer heard.",
+     "de": "Im Dungeon hallen Schritte, Kreaturen und Fähigkeiten jetzt nach, und der Wald draußen ist nicht mehr zu hören."
+    },
+    {
+     "es": "Menú de Esc > Créditos: de quién son los íconos, sonidos y tipografías de terceros, y las licencias.",
+     "en": "Esc menu > Credits: who made the third-party icons, sounds and fonts, plus the licenses.",
+     "de": "Esc-Menü > Credits: von wem die Icons, Sounds und Schriften Dritter stammen, dazu die Lizenzen."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Los demás jugadores se mueven de forma más fluida, también con una conexión inestable.",
+     "en": "Other players now move more smoothly, even on an unstable connection.",
+     "de": "Andere Spieler bewegen sich jetzt flüssiger, auch bei instabiler Verbindung."
+    },
+    {
+     "es": "Menos tirones la primera vez que se usa cada habilidad: se preparan durante la pantalla de carga.",
+     "en": "Less stuttering the first time each skill is used: they are now prepared during the loading screen.",
+     "de": "Weniger Ruckler beim ersten Einsatz jeder Fähigkeit: Sie werden jetzt im Ladebildschirm vorbereitet."
+    },
+    {
+     "es": "La Espada de Fuego y el Arco de Fuego se venden a 97 de oro (antes 390).",
+     "en": "Sword of Fire and Bow of Fire now sell for 97 gold (was 390).",
+     "de": "Sword of Fire und Bow of Fire bringen beim Verkauf jetzt 97 Gold (vorher 390)."
+    },
+    {
+     "es": "El ambiente del bosque cambia según la zona: más bajo en la ciudad y la aldea nevada, más grave en el Bosque embrujado.",
+     "en": "The forest ambience changes with the area: quieter in the City and Snow Village, deeper in the Haunted Forest.",
+     "de": "Die Waldgeräusche ändern sich je nach Gebiet: leiser in City und Snow Village, tiefer im Haunted Forest."
+    },
+    {
+     "es": "En peleas grandes los sonidos ya no se amontonan ni saturan.",
+     "en": "In big fights, sounds no longer pile up or distort.",
+     "de": "In großen Kämpfen überlagern sich die Sounds nicht mehr und übersteuern nicht."
+    },
+    {
+     "es": "Corregido: si se cortaba la conexión al servidor oficial, el nombre quedaba ocupado hasta 45 segundos. Ahora se puede volver enseguida.",
+     "en": "Fixed: after losing the connection to the official server, the name stayed taken for up to 45 seconds. Rejoining now works right away.",
+     "de": "Behoben: Nach einem Verbindungsabbruch zum offiziellen Server blieb der Name bis zu 45 Sekunden belegt. Jetzt klappt die Rückkehr sofort."
+    },
+    {
+     "es": "Corregido: si una criatura cambiaba de objetivo en medio de un golpe, el daño lo recibía el nuevo, aunque estuviera lejos.",
+     "en": "Fixed: when a creature switched targets in the middle of a hit, the new target took the damage, even from far away.",
+     "de": "Behoben: Wechselte eine Kreatur mitten im Schlag das Ziel, traf der Schaden das neue Ziel, selbst wenn es weit entfernt war."
+    },
+    {
+     "es": "Corregido: en grupo, el sonido del bosque se repetía por cada jugador cercano y se oía cada vez más fuerte.",
+     "en": "Fixed: in a group, the forest sound played once per nearby player and kept getting louder.",
+     "de": "Behoben: In der Gruppe lief das Waldgeräusch für jeden Spieler in der Nähe einmal und wurde dadurch immer lauter."
+    },
+    {
+     "es": "Apagar la música en Opciones > Sonido ahora queda guardado para la próxima vez.",
+     "en": "Turning the music off in Options > Sound is now remembered for the next session.",
+     "de": "Wird die Musik unter Optionen > Sound ausgeschaltet, bleibt das jetzt auch beim nächsten Start so."
+    },
+    {
+     "es": "Al entrar a una partida llena, ahora se avisa que no hay lugar. Antes solo se agotaba la espera.",
+     "en": "Joining a full session now says there is no room. Before, the connection simply timed out.",
+     "de": "Beim Beitritt zu einer vollen Sitzung wird jetzt angezeigt, dass kein Platz ist. Vorher lief nur die Wartezeit ab."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 58,
    "commit": "b51cfa1",
    "date": "2026-12-26T05:26:10Z",

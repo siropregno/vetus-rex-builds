@@ -4,6 +4,160 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 63,
+   "commit": "acffa92",
+   "date": "2026-12-27T21:25:14Z",
+   "sources": {
+    "2026-12-27-cuerpo-femenino.json": "eda091914d9c"
+   },
+   "added": [
+    {
+     "es": "Diez caras nuevas, cinco por género. Se eligen con flechas al crear el personaje o en Apariencia.",
+     "en": "Ten new faces, five per gender. Pick them with the arrows at creation or under Appearance.",
+     "de": "Zehn neue Gesichter, fünf pro Geschlecht. Auswahl mit Pfeilen beim Erstellen oder unter „Appearance“."
+    },
+    {
+     "es": "Siete barbas, del color del pelo, para las caras masculinas: corta, llena, larga, candado, bigote, chivo y patillas.",
+     "en": "Seven beards in your hair color, for male faces: short, full, long, goatee, moustache, chin beard and sideburns.",
+     "de": "Sieben Bärte in der Haarfarbe, für männliche Gesichter: kurz, voll, lang, Kinnbart mit Schnurrbart, Schnurrbart, Ziegenbart und Koteletten."
+    },
+    {
+     "es": "Aros y argolla de nariz, dorados o plateados, para todas las caras: colgantes, argollas, doble argolla o esferitas, en una oreja o en las dos.",
+     "en": "Earrings and a nose ring, in gold or silver, for every face: drops, hoops, double hoops or studs, on one ear or both.",
+     "de": "Ohrringe und ein Nasenring, in Gold oder Silber, für alle Gesichter: Hänger, Creolen, doppelte Creolen oder Stecker, an einem Ohr oder an beiden."
+    },
+    {
+     "es": "Tres peinados nuevos: coleta, rodete y rodete bajo.",
+     "en": "Three new hairstyles: ponytail, bun and low bun.",
+     "de": "Drei neue Frisuren: Pferdeschwanz, Dutt und tiefer Dutt."
+    },
+    {
+     "es": "Tres colores de pelo nuevos: blanco, sangre y musgo.",
+     "en": "Three new hair colors: white, blood and moss.",
+     "de": "Drei neue Haarfarben: Weiß, Blut und Moos."
+    },
+    {
+     "es": "Tamaño del personaje: pequeño, mediano o grande, al crearlo o en Apariencia. Solo cambia cómo se ve.",
+     "en": "Character size: small, average or big, at creation or under Appearance. It only changes how the character looks.",
+     "de": "Charaktergröße: klein, mittel oder groß, beim Erstellen oder unter „Appearance“. Ändert nur das Aussehen."
+    },
+    {
+     "es": "Un dado al crear el personaje sortea la apariencia. Conserva el género, el nombre y los atributos.",
+     "en": "A dice button at character creation rolls a random look. It keeps the gender, name and attributes.",
+     "de": "Ein Würfel bei der Charaktererstellung wählt ein zufälliges Aussehen. Geschlecht, Name und Attribute bleiben."
+    },
+    {
+     "es": "El objetivo nuevo de una misión aparece arriba en el medio de la pantalla al aceptarla y al cumplir cada paso.",
+     "en": "A quest's new objective now appears at the top center of the screen when you accept it and after each step.",
+     "de": "Das neue Ziel einer Quest erscheint jetzt oben in der Bildschirmmitte, wenn du sie annimmst und nach jedem Schritt."
+    },
+    {
+     "es": "La mazmorra está decorada con huevos de araña en las esquinas, las escaleras y el descanso.",
+     "en": "The dungeon is now decorated with spider eggs in its corners, on the stairs and on the landing.",
+     "de": "Der Dungeon ist jetzt mit Spinneneiern in den Ecken, auf den Treppen und auf dem Treppenabsatz geschmückt."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Los ojos tienen iris y pupila, y colores más apagados. Los de siempre (grises) siguen igual.",
+     "en": "Eyes now have an iris and a pupil, in more muted colors. The original grey eyes stay the same.",
+     "de": "Augen haben jetzt Iris und Pupille, in gedämpfteren Farben. Die ursprünglichen grauen Augen bleiben gleich."
+    },
+    {
+     "es": "Las cejas ahora tienen volumen y siguen el color del pelo. El color de pelo se puede elegir también sin pelo.",
+     "en": "Eyebrows now have volume and follow your hair color. You can also pick a hair color with no hair.",
+     "de": "Augenbrauen haben jetzt Volumen und folgen der Haarfarbe. Die Haarfarbe lässt sich auch ohne Haare wählen."
+    },
+    {
+     "es": "Los ocho colores de pelo de siempre tienen tonos más apagados y se distinguen mejor entre sí. Cada personaje conserva el que eligió.",
+     "en": "The eight existing hair colors have more muted tones and are easier to tell apart. Every character keeps the one they picked.",
+     "de": "Die acht bisherigen Haarfarben sind gedämpfter und besser zu unterscheiden. Jeder Charakter behält die gewählte Farbe."
+    },
+    {
+     "es": "La apariencia se elige con flechas, al crear el personaje y en Apariencia: cara, tamaño, tono de piel, peinado, color de pelo, barba, accesorios y ojos.",
+     "en": "Looks are now picked with arrows, at creation and under Appearance: face, size, skin tone, hairstyle, hair color, beard, accessories and eyes.",
+     "de": "Das Aussehen wird jetzt mit Pfeilen gewählt, beim Erstellen und unter „Appearance“: Gesicht, Größe, Hautton, Frisur, Haarfarbe, Bart, Accessoires und Augen."
+    },
+    {
+     "es": "Los retratos son la cara 3D de cada personaje, con su pelo, barba, ojos y accesorios: el tuyo, el del objetivo, los del grupo, los de los NPCs y los de la lista de personajes.",
+     "en": "Portraits now show each character's 3D face, with their hair, beard, eyes and accessories: yours, your target's, your group's, the NPCs' and the ones in the character list.",
+     "de": "Porträts zeigen jetzt das 3D-Gesicht jedes Charakters mit Haaren, Bart, Augen und Accessoires: deins, das des Ziels, der Gruppe, der NPCs und in der Charakterliste."
+    },
+    {
+     "es": "Andren y Nivo tienen cara propia, uno con bigote y el otro con barba. Lobbe lleva armadura de placas de acero, y aros y argolla en la nariz de plata.",
+     "en": "Andren and Nivo have their own faces, one with a moustache and the other with a beard. Lobbe wears steel plate armor, silver earrings and a nose ring.",
+     "de": "Andren und Nivo haben eigene Gesichter, der eine mit Schnurrbart, der andere mit Vollbart. Lobbe trägt eine Plattenrüstung aus Stahl, silberne Ohrringe und einen Nasenring."
+    },
+    {
+     "es": "Todos los peinados tienen mechones nuevos, del mismo estilo que la cara y en la dirección en la que se peina cada uno.",
+     "en": "All hairstyles have new strands that match the style of the face and follow the way each one is combed.",
+     "de": "Alle Frisuren haben neue Strähnen, die zum Stil des Gesichts passen und der jeweiligen Kämmrichtung folgen."
+    },
+    {
+     "es": "Los NPCs, los avisos y los títulos le hablan en femenino a los personajes femeninos.",
+     "en": "In Spanish, NPCs, notices and titles now address female characters in the feminine.",
+     "de": "Auf Spanisch sprechen NPCs, Hinweise und Titel weibliche Charaktere jetzt in der weiblichen Form an."
+    },
+    {
+     "es": "El sonido del bosque cambia de a poco al pasar de una zona a otra.",
+     "en": "The forest ambience now changes gradually when you move from one area to another.",
+     "de": "Die Waldgeräusche ändern sich jetzt allmählich, wenn du von einem Gebiet ins andere gehst."
+    },
+    {
+     "es": "Las pisadas suenan más bajas y más nítidas.",
+     "en": "Footsteps are quieter and clearer.",
+     "de": "Schritte sind leiser und klingen klarer."
+    },
+    {
+     "es": "Corregido: el pelo largo y la melena se metían dentro de la espalda al pelear o correr, y la nuca asomaba por el pelo corto.",
+     "en": "Fixed: long and shoulder-length hair sank into the back while fighting or running, and the back of the head showed through short hair.",
+     "de": "Behoben: Lange und schulterlange Haare verschwanden beim Kämpfen oder Laufen im Rücken, und der Hinterkopf schien durch kurze Haare."
+    },
+    {
+     "es": "Corregido: el cuello de los personajes tenía rayas verticales y un corte claro adelante.",
+     "en": "Fixed: character necks showed vertical stripes and a light cut at the front.",
+     "de": "Behoben: Die Hälse der Charaktere zeigten senkrechte Streifen und vorne eine helle Kante."
+    },
+    {
+     "es": "Corregido: con la interfaz agrandada, el botón Crear personaje quedaba cortado.",
+     "en": "Fixed: the Create character button was cut off with a larger interface scale.",
+     "de": "Behoben: Bei vergrößerter Oberfläche war die Schaltfläche „Create character“ abgeschnitten."
+    },
+    {
+     "es": "Los personajes femeninos y Lobbe tienen cuerpo propio, con cualquier ropa o armadura (antes compartían el masculino).",
+     "en": "Female characters and Lobbe now have their own body with any clothes or armor (they used to share the male one).",
+     "de": "Weibliche Charaktere und Lobbe haben jetzt einen eigenen Körper, mit jeder Kleidung und Rüstung (bisher war es der männliche)."
+    },
+    {
+     "es": "La piel del cuerpo tiene sombras nuevas, con los músculos apenas marcados. El cuerpo femenino tiene las suyas.",
+     "en": "Body skin has new shading, with softly hinted muscles. The female body has its own.",
+     "de": "Die Körperhaut hat neue Schattierungen mit leicht angedeuteten Muskeln. Der weibliche Körper hat eigene."
+    },
+    {
+     "es": "Corregido: después de pasar la cámara a través de un NPC o una criatura, a veces se seguían viendo con partes mezcladas (el pelo detrás de la cara, la espalda sobre el pecho).",
+     "en": "Fixed: after moving the camera through an NPC or a creature, they sometimes kept showing mixed-up parts (hair behind the face, back over the chest).",
+     "de": "Behoben: Nachdem die Kamera durch einen NPC oder eine Kreatur gefahren war, blieben manchmal Teile vertauscht (Haare hinter dem Gesicht, Rücken über der Brust)."
+    },
+    {
+     "es": "Corregido: la pollera de la armadura de Lobbe estaba doblada y se metía en la pierna.",
+     "en": "Fixed: the skirt of Lobbe's armor was bent and sank into the leg.",
+     "de": "Behoben: Der Rock von Lobbes Rüstung war verbogen und steckte im Bein."
+    },
+    {
+     "es": "Las armaduras de placas de bronce, hierro y acero son más completas: suman metal en los muslos, la espalda alta y la ingle. La armadura que dan no cambia.",
+     "en": "Bronze, iron and steel plate armor is more complete, with added metal on the thighs, upper back and groin. The armor it gives is unchanged.",
+     "de": "Plattenrüstungen aus Bronze, Eisen und Stahl sind vollständiger: mit zusätzlichem Metall an Oberschenkeln, oberem Rücken und Leiste. Ihr Rüstungswert bleibt gleich."
+    },
+    {
+     "es": "La ropa inicial es nueva: camisa de lino con cuello atado, metida en el pantalón. Andren lleva la misma, de color óxido.",
+     "en": "New starting clothes: a linen shirt with a laced neck, tucked into the trousers. Andren wears the same outfit in rust.",
+     "de": "Neue Startkleidung: ein Leinenhemd mit geschnürtem Kragen, in die Hose gesteckt. Andren trägt die gleiche in Rostrot."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 61,
    "commit": "d02351c",
    "date": "2026-12-27T03:06:55Z",

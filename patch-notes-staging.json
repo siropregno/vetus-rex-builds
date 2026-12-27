@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 61,
+   "commit": "d02351c",
+   "date": "2026-12-27T03:06:55Z",
+   "sources": {
+    "2026-12-26-descripcion-de-armas.json": "373521bd6794"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Las armas de Redención y de Fuego ahora muestran su descripción en la ficha.",
+     "en": "Redemption and Fire weapons now show their description in the item tooltip.",
+     "de": "Redemption- und Fire-Waffen zeigen jetzt ihre Beschreibung in der Gegenstandsinfo."
+    },
+    {
+     "es": "Corregido: las fichas de objeto altas se cortaban cerca del borde de la pantalla.",
+     "en": "Fixed: tall item tooltips were cut off near the edge of the screen.",
+     "de": "Behoben: Hohe Gegenstandsinfos wurden am Bildschirmrand abgeschnitten."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 59,
    "commit": "a233129",
    "date": "2026-12-26T14:12:00Z",

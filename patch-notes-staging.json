@@ -4,6 +4,86 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 64,
+   "commit": "697f2d8",
+   "date": "2026-12-28T03:13:15Z",
+   "sources": {
+    "2026-12-27-cueva-que-baja-y-misiones.json": "55aed19534ae"
+   },
+   "added": [
+    {
+     "es": "Con dos misiones o más, cada una lleva un número en la lista, en el mapa y en el minimapa.",
+     "en": "With two or more quests, each one has a number in the list, on the map and on the minimap.",
+     "de": "Bei zwei oder mehr Quests trägt jede eine Nummer in der Liste, auf der Karte und auf der Minikarte."
+    },
+    {
+     "es": "El mapa y el minimapa pintan en naranja la zona donde están las criaturas que pide una misión.",
+     "en": "The map and minimap now shade in orange the area where a quest's creatures live.",
+     "de": "Karte und Minikarte färben das Gebiet orange, in dem die Kreaturen einer Quest leben."
+    },
+    {
+     "es": "Los botones suenan al hacer click.",
+     "en": "Buttons now make a click sound.",
+     "de": "Schaltflächen klicken jetzt hörbar."
+    }
+   ],
+   "modified": [
+    {
+     "es": "La mazmorra ahora baja: las escaleras descienden hasta la primera sala y de ahí a la segunda, al fondo de la cueva.",
+     "en": "The dungeon now goes down: its stairs descend to the first hall and then to the second, at the bottom of the cave.",
+     "de": "Der Dungeon führt jetzt nach unten: Die Treppen führen hinab in die erste Halle und dann in die zweite am Grund der Höhle."
+    },
+    {
+     "es": "Corregido: la Araña matriarca abandonaba la pelea y se curaba al trabarse contra los árboles de su nido.",
+     "en": "Fixed: the Spider Matriarch gave up the fight and healed when she got stuck on the trees of her nest.",
+     "de": "Behoben: Die Spider Matriarch brach den Kampf ab und heilte sich, wenn sie an den Bäumen ihres Nests hängen blieb."
+    },
+    {
+     "es": "En la pelea con la Araña matriarca, al morir un huevo o una cría seleccionada, el objetivo vuelve a ella.",
+     "en": "In the Spider Matriarch fight, when a targeted egg or hatchling dies, the target goes back to her.",
+     "de": "Im Kampf gegen die Spider Matriarch springt das Ziel zu ihr zurück, wenn ein anvisiertes Ei oder Jungtier stirbt."
+    },
+    {
+     "es": "Los números de la barra rápida van en un círculo negro con borde dorado y se leen bien sobre cualquier habilidad.",
+     "en": "Quickbar numbers sit in a black circle with a gold border and are easy to read over any skill.",
+     "de": "Die Zahlen der Schnellleiste stehen in einem schwarzen Kreis mit goldenem Rand und sind auf jeder Fähigkeit gut lesbar."
+    },
+    {
+     "es": "Al pasar el mouse por el reloj del minimapa se ven la hora real, la del juego y el tiempo jugado, cada una con su nombre.",
+     "en": "Hovering the minimap clock shows the real time, the game time and the time played, each one labeled.",
+     "de": "Beim Überfahren der Minikarten-Uhr erscheinen echte Uhrzeit, Spielzeit und gespielte Zeit, jeweils beschriftet."
+    },
+    {
+     "es": "Las pisadas de los demás se oyen hasta 20 m, y el sonido de subir de nivel ya no tiene eco en la mazmorra.",
+     "en": "Other characters' footsteps can be heard up to 20 m away, and the level-up sound no longer echoes in the dungeon.",
+     "de": "Schritte anderer Charaktere sind bis 20 m weit zu hören, und der Stufenaufstieg hallt im Dungeon nicht mehr nach."
+    },
+    {
+     "es": "Corregido: vibraban el marcador del propio personaje y los carteles de diálogo al acercarse o alejarse.",
+     "en": "Fixed: the player's own marker jittered, and so did speech bubbles when moving closer or away.",
+     "de": "Behoben: Die Markierung des eigenen Charakters zitterte, ebenso Sprechblasen beim Näherkommen oder Entfernen."
+    },
+    {
+     "es": "Corregido: los guantes de placas de bronce, hierro y acero tenían la protección en la palma y no en el dorso de la mano.",
+     "en": "Fixed: bronze, iron and steel plate gloves had their metal guard on the palm instead of the back of the hand.",
+     "de": "Behoben: Plattenhandschuhe aus Bronze, Eisen und Stahl trugen den Metallschutz auf der Handfläche statt auf dem Handrücken."
+    },
+    {
+     "es": "Corregido: el cuello de Nivo asomaba por detrás de la cabeza, y su saludo no cambiaba al hablarle a un personaje femenino.",
+     "en": "Fixed: Nivo's neck stuck out behind his head, and in Spanish his greeting ignored female characters.",
+     "de": "Behoben: Nivos Hals ragte hinter dem Kopf hervor, und auf Spanisch beachtete seine Begrüßung weibliche Charaktere nicht."
+    }
+   ],
+   "removed": [
+    {
+     "es": "Papá Noel ya no cruza el cielo ni deja regalos.",
+     "en": "Santa Claus no longer flies across the sky or drops gifts.",
+     "de": "Santa Claus fliegt nicht mehr über den Himmel und wirft keine Geschenke mehr ab."
+    }
+   ]
+  },
+  {
+   "version": "0.2.3.0",
    "build": 63,
    "commit": "acffa92",
    "date": "2026-12-27T21:25:14Z",

@@ -4,6 +4,121 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 65,
+   "commit": "03d23c5",
+   "date": "2026-12-28T13:49:30Z",
+   "sources": {
+    "2026-12-28-tunicas-y-guantes.json": "5b819d6111d3"
+   },
+   "added": [
+    {
+     "es": "Orvel, un viejo alquimista, vive en una casa de la Ciudad y da las misiones de las flores y de la poción, que antes daba Andren.",
+     "en": "Orvel, an old alchemist, lives in a house in the City and gives the flower and potion quests, which used to be Andren's.",
+     "de": "Orvel, ein alter Alchemist, wohnt in einem Haus in der Stadt und vergibt die Blumen- und die Trankquest, die vorher Andren hatte."
+    },
+    {
+     "es": "La mesa de alquimia de Orvel se usa con un clic: abre la fabricación en Alquimia. Con la misión de la poción, suelta chispas.",
+     "en": "Orvel's alchemy table can be used with a click: it opens crafting on the Alchemy tab. It sparkles during the potion quest.",
+     "de": "Orvels Alchemietisch lässt sich anklicken und öffnet die Herstellung bei Alchemie. Während der Trankquest funkelt er."
+    },
+    {
+     "es": "Tadeo, el carpintero, tiene su puesto en la Ciudad. El tocón con el hacha clavada se usa con un clic y abre la fabricación en Carpintería.",
+     "en": "Tadeo, the carpenter, has a stall in the City. Click the stump with the axe in it to open crafting on the Carpentry tab.",
+     "de": "Tadeo, der Zimmermann, hat einen Stand in der Stadt. Ein Klick auf den Baumstumpf mit der Axt öffnet die Herstellung bei Carpentry."
+    },
+    {
+     "es": "La Ciudad tiene una plaza con la estatua de un viejo rey frente a la iglesia, un puesto de comida, una huerta, un fogón y más faroles y plantas.",
+     "en": "The City has a square with the statue of an old king in front of the church, a food stall, a vegetable garden, a campfire, and more lanterns and plants.",
+     "de": "Die Stadt hat einen Platz mit der Statue eines alten Königs vor der Kirche, einen Essensstand, einen Gemüsegarten, ein Lagerfeuer und mehr Laternen und Pflanzen."
+    },
+    {
+     "es": "Guantes de aprendiz de lino, lana y seda (nivel 1, 5 y 9). Los sueltan las criaturas de su nivel.",
+     "en": "Apprentice's Gloves in linen, wool and silk (level 1, 5 and 9), dropped by creatures of their level.",
+     "de": "Apprentice's Gloves aus Leinen, Wolle und Seide (Stufe 1, 5 und 9), Beute von Kreaturen ihrer Stufe."
+    },
+    {
+     "es": "El mapa y el minimapa marcan dónde se hace el paso en curso de cada misión: espadas para matar, bolsa para juntar, mano para usar un objeto.",
+     "en": "The map and the minimap mark where each quest's current step takes place: swords to kill, a bag to gather, a hand to use an object.",
+     "de": "Karte und Minikarte zeigen, wo der aktuelle Schritt jeder Quest stattfindet: Schwerter zum Töten, Beutel zum Sammeln, Hand zum Benutzen."
+    },
+    {
+     "es": "En la ficha de una misión, \"Seguir\" marca o saca sus objetivos del mapa, y \"Ver en el mapa\" lo abre en el lugar más cercano.",
+     "en": "In a quest's details, \"Track\" shows or hides its objectives on the map, and \"View on map\" opens it at the closest place.",
+     "de": "In den Questdetails blendet \"Track\" die Ziele auf der Karte ein oder aus, und \"View on map\" öffnet sie am nächstgelegenen Ort."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Los números de la barra rápida ya no llevan círculo: van en claro, con una sombra suave que los separa del ícono.",
+     "en": "Quickbar numbers no longer have a circle: they are light, with a soft shadow that sets them apart from the icon.",
+     "de": "Die Zahlen der Schnellleiste haben keinen Kreis mehr: Sie sind hell, mit einem weichen Schatten, der sie vom Symbol abhebt."
+    },
+    {
+     "es": "Las zonas de caza del mapa y el minimapa van en amarillo, con bordes suaves, y ya no cubren la Ciudad ni la casa del muelle.",
+     "en": "Hunting areas on the map and minimap are now yellow, with soft edges, and no longer cover the City or the Dock House.",
+     "de": "Jagdgebiete auf Karte und Minikarte sind jetzt gelb, mit weichen Rändern, und bedecken die Stadt und das Dock House nicht mehr."
+    },
+    {
+     "es": "El estandarte de los duelos lleva dos espadas cruzadas. Las banderas de la Ciudad son negras, con un sol blanco.",
+     "en": "The duel banner now bears two crossed swords. The City's banners are black with a white sun.",
+     "de": "Das Duellbanner trägt jetzt zwei gekreuzte Schwerter. Die Banner der Stadt sind schwarz mit einer weißen Sonne."
+    },
+    {
+     "es": "Los caminos de piedra quedan un poco hundidos en el pasto en todo el mundo.",
+     "en": "Stone paths now sit slightly below the grass all over the world.",
+     "de": "Steinwege liegen jetzt überall in der Welt etwas tiefer als das Gras."
+    },
+    {
+     "es": "Las pociones se fabrican a 5 metros o menos de una mesa de alquimia. Las terminadas se retiran en cualquier lado.",
+     "en": "Potions can only be brewed within 5 meters of an alchemy table. Finished ones can be collected anywhere.",
+     "de": "Tränke lassen sich nur im Umkreis von 5 Metern um einen Alchemietisch brauen. Fertige kann man überall abholen."
+    },
+    {
+     "es": "Las tablas, los arcos y los báculos se fabrican a 5 metros o menos del tocón de un carpintero. Los terminados se retiran en cualquier lado.",
+     "en": "Planks, bows and staves can only be made within 5 meters of a carpenter's stump. Finished ones can be collected anywhere.",
+     "de": "Bretter, Bögen und Stäbe lassen sich nur im Umkreis von 5 Metern um den Baumstumpf eines Zimmermanns herstellen. Fertige kann man überall abholen."
+    },
+    {
+     "es": "La Túnica de aprendiz viste pecho y piernas, con zapatos, y no va con unas perneras: poner una saca la otra. Da más armadura: 18, 32 y 46 (antes 10, 18 y 26).",
+     "en": "The Apprentice's Tunic now covers chest and legs, shoes included. It replaces leggings and gives more armor: 18, 32 and 46 (was 10, 18 and 26).",
+     "de": "Die Apprentice's Tunic bedeckt jetzt Brust und Beine, samt Schuhen. Sie ersetzt Beinschienen und gibt mehr Rüstung: 18, 32 und 46 (vorher 10, 18 und 26)."
+    },
+    {
+     "es": "Las túnicas de aprendiz tienen sombras suaves entre las telas, sin líneas negras en los bordes.",
+     "en": "Apprentice's Tunics have soft shading between layers instead of black outlines.",
+     "de": "Apprentice's Tunics haben weiche Schatten zwischen den Stoffen statt schwarzer Umrisse."
+    },
+    {
+     "es": "La lista de misiones debajo del minimapa muestra solo el paso en curso.",
+     "en": "The quest list under the minimap shows only the current step.",
+     "de": "Die Questliste unter der Minikarte zeigt nur den aktuellen Schritt."
+    },
+    {
+     "es": "Todos los NPC aparecen en el mapa y en el minimapa: con el ícono de NPC o, si tienen una misión, con el de la misión.",
+     "en": "All NPCs appear on the map and the minimap, with the NPC icon or, if they have a quest, the quest icon.",
+     "de": "Alle NPCs erscheinen auf Karte und Minikarte, mit dem NPC-Symbol oder, wenn sie eine Quest haben, dem Questsymbol."
+    },
+    {
+     "es": "La ficha de una misión ocupa solo el alto de su texto.",
+     "en": "A quest's details window is only as tall as its text.",
+     "de": "Das Questfenster ist nur so hoch wie sein Text."
+    },
+    {
+     "es": "La misión de Lobbe dice \"Matar Araña matriarca\" en lugar de \"Recolectar Trofeo de la Matriarca\".",
+     "en": "Lobbe's quest now reads \"Kill Spider Matriarch\" instead of \"Collect Matriarch's Trophy\".",
+     "de": "Lobbes Quest lautet jetzt \"Kill Spider Matriarch\" statt \"Collect Matriarch's Trophy\"."
+    }
+   ],
+   "removed": [
+    {
+     "es": "La opción \"NPCs\" del mapa: ahora salen siempre.",
+     "en": "The map's \"NPCs\" option: they are always shown now.",
+     "de": "Die Kartenoption \"NPCs\": Sie werden jetzt immer angezeigt."
+    }
+   ]
+  },
+  {
+   "version": "0.2.3.0",
    "build": 64,
    "commit": "697f2d8",
    "date": "2026-12-28T03:13:15Z",

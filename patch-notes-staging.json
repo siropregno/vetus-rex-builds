@@ -4,6 +4,24 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 66,
+   "commit": "f6268a6",
+   "date": "2026-12-28T14:29:54Z",
+   "sources": {
+    "2026-12-28-sonido-de-botones.json": "130b3b02bf99"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Los botones tienen un sonido nuevo: uno al apretar y otro al soltar.",
+     "en": "Buttons have a new sound: one when pressed and another when released.",
+     "de": "Schaltflächen klingen jetzt anders: ein Ton beim Drücken, ein zweiter beim Loslassen."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 65,
    "commit": "03d23c5",
    "date": "2026-12-28T13:49:30Z",

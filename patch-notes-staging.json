@@ -4,6 +4,126 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 71,
+   "commit": "c0e7eb3",
+   "date": "2026-12-29T03:31:57Z",
+   "sources": {
+    "2026-12-28-comparar-y-balance.json": "0fd9e0ae1ab0",
+    "2026-12-28-portal-doble-clic-y-luz.json": "17be54f9f261"
+   },
+   "added": [
+    {
+     "es": "En la ventana de personaje, un ojo en cada pieza equipada permite ocultarla sin sacarla. Sigue dando sus atributos y los demás tampoco la ven.",
+     "en": "In the character window, an eye on each equipped piece hides it without removing it. It keeps its stats, and others don't see it either.",
+     "de": "Im Charakterfenster blendet ein Auge an jedem angelegten Teil dieses aus, ohne es abzulegen. Die Werte bleiben, auch andere sehen es nicht."
+    },
+    {
+     "es": "El lobizón élite aúlla y otros lobizones aparecen en un humo de sombras, hasta 5 a la vez. Si lo aturdís antes de que termine, no viene ninguno.",
+     "en": "The elite lobizon howls and other lobizons appear in a cloud of shadow, up to 5 at a time. Stun it before it finishes and none come.",
+     "de": "Der Elite-Lobizon heult und weitere Lobizons erscheinen in einer Schattenwolke, bis zu 5 gleichzeitig. Wer ihn vorher betäubt, verhindert das."
+    },
+    {
+     "es": "Jaguaru, un mercader, está en la Ciudad al lado del puesto de comida. Compra tus cosas y vende pociones de vida y de maná, a 120 de oro cada una.",
+     "en": "Jaguaru, a merchant, stands by the food stall in the City. He buys your goods and sells health and mana potions for 120 gold each.",
+     "de": "Jaguaru, ein Händler, steht in der Stadt neben dem Essensstand. Er kauft deine Sachen und verkauft Health Potions und Mana Potions für je 120 Gold."
+    },
+    {
+     "es": "Se puede seguir a otro jugador: clic derecho sobre él y \"Seguir\". Se corta al moverte.",
+     "en": "You can follow another player: right click them and choose \"Follow\". Moving stops it.",
+     "de": "Du kannst einem anderen Spieler folgen: Rechtsklick und \"Follow\". Eigene Bewegung beendet es."
+    },
+    {
+     "es": "Agapantos, flores azules en el Camino del muelle y el Bosque infestado. Con 5 se prepara la Poción de regeneración de maná: 30% del maná en 10 segundos.",
+     "en": "Agapanthus, blue flowers on the Dock Road and in the Infested Forest. Five make a Mana Regeneration Potion: 30% of your mana over 10 seconds.",
+     "de": "Agapanthus, blaue Blumen an der Dock Road und im Infested Forest. Aus 5 entsteht die Mana Regeneration Potion: 30% Mana in 10 Sekunden."
+    },
+    {
+     "es": "Las opciones se pueden abrir desde la selección de personaje.",
+     "en": "Options can be opened from the character selection screen.",
+     "de": "Die Optionen lassen sich in der Charakterauswahl öffnen."
+    },
+    {
+     "es": "En la ventana de personaje, pasar el mouse por un atributo explica para qué sirve.",
+     "en": "In the character window, hovering an attribute explains what it does.",
+     "de": "Im Charakterfenster erklärt ein Attribut beim Darüberfahren, wofür es gut ist."
+    }
+   ],
+   "modified": [
+    {
+     "es": "La ficha de un equipable avisa \"SHIFT para comparar\" cuando hay algo puesto en ese lugar, en el inventario y en los enlaces del chat.",
+     "en": "Gear cards now show \"SHIFT to compare\" when something is worn in that slot, in the inventory and in chat links.",
+     "de": "Ausrüstungskarten zeigen jetzt \"SHIFT to compare\", wenn in diesem Slot etwas getragen wird, im Inventar und bei Chat-Links."
+    },
+    {
+     "es": "Pombero y Lobizón equilibrados según su nivel: el Pombero tiene 130 de vida (antes 100) y pega 65 (antes 95); el Lobizón tiene 140 de vida (antes 130).",
+     "en": "Pombero and Lobizon balanced for their level: the Pombero has 130 health (was 100) and hits for 65 (was 95); the Lobizon has 140 health (was 130).",
+     "de": "Pombero und Lobizon passend zur Stufe angeglichen: Pombero hat 130 Leben (vorher 100) und 65 Schaden (vorher 95), Lobizon 140 Leben (vorher 130)."
+    },
+    {
+     "es": "La telaraña de la Araña matriarca atrapa durante 3 segundos (antes 2).",
+     "en": "The Spider Matriarch's web now traps for 3 seconds (was 2).",
+     "de": "Das Netz der Spider Matriarch hält jetzt 3 Sekunden fest (vorher 2)."
+    },
+    {
+     "es": "La misión de la Matriarca, de Lobbe, se ofrece desde el nivel 10 (antes 6).",
+     "en": "Lobbe's Matriarch quest is now offered from level 10 (was 6).",
+     "de": "Lobbes Quest Matriarch gibt es jetzt ab Stufe 10 (vorher 6)."
+    },
+    {
+     "es": "El Lobizón tiene el pelaje más oscuro.",
+     "en": "The Lobizon has darker fur.",
+     "de": "Der Lobizon hat dunkleres Fell."
+    },
+    {
+     "es": "Caminar hacia atrás es más lento: al 75% de la velocidad de correr hacia adelante.",
+     "en": "Walking backwards is slower: 75% of the forward running speed.",
+     "de": "Rückwärtsgehen ist langsamer: 75% der Laufgeschwindigkeit nach vorn."
+    },
+    {
+     "es": "Corregido: los árboles secos se podían atravesar.",
+     "en": "Fixed: dead trees could be walked through.",
+     "de": "Behoben: Durch die kahlen Bäume konnte man hindurchlaufen."
+    },
+    {
+     "es": "La mazmorra ya no queda por debajo del nivel del agua: no te ahogás en sus salas.",
+     "en": "The dungeon is no longer below water level: you don't drown in its rooms.",
+     "de": "Der Dungeon liegt nicht mehr unter dem Wasserspiegel: In seinen Räumen ertrinkt man nicht mehr."
+    },
+    {
+     "es": "El chat y el registro de combate son un solo cuadro con pestañas: Todo, General, Combate y Sistema.",
+     "en": "The chat and the combat log are now one box with tabs: All, General, Combat and System.",
+     "de": "Chat und Kampflog sind jetzt ein Fenster mit Reitern: All, General, Combat und System."
+    },
+    {
+     "es": "Un clic en el reloj del minimapa cambia lo que marca: tiempo jugado, hora real u hora del juego.",
+     "en": "Clicking the minimap clock changes what it shows: time played, real time or game time.",
+     "de": "Ein Klick auf die Uhr an der Minimap wechselt die Anzeige: Spielzeit, echte Zeit oder Zeit im Spiel."
+    },
+    {
+     "es": "El veneno se ve como calaveritas verdes y la lluvia suena más baja.",
+     "en": "Poison shows as small green skulls, and the rain is quieter.",
+     "de": "Gift zeigt kleine grüne Totenköpfe, und der Regen ist leiser."
+    },
+    {
+     "es": "Corregido: recuadros negros al crear un personaje y al aparecer el globo de texto de un NPC.",
+     "en": "Fixed: black boxes in character creation and when an NPC's speech bubble appeared.",
+     "de": "Behoben: Schwarze Kästen bei der Charaktererstellung und beim Erscheinen von NPC-Sprechblasen."
+    },
+    {
+     "es": "Los portales de la mazmorra se usan con doble clic, para entrar y para salir. Desde lejos, el personaje corre hasta el portal.",
+     "en": "Dungeon portals are now used with a double click, both to enter and to leave. From afar, the character runs to the portal first.",
+     "de": "Dungeon-Portale werden jetzt per Doppelklick benutzt, zum Betreten und zum Verlassen. Aus der Ferne läuft die Figur zuerst zum Portal."
+    },
+    {
+     "es": "Corregido: árboles, personajes y objetos parecían iluminados desde el suelo. Ahora lo que mira hacia abajo queda en sombra.",
+     "en": "Fixed: trees, characters and objects looked as if lit from the ground. Surfaces facing down are now in shade.",
+     "de": "Behoben: Bäume, Figuren und Gegenstände wirkten wie vom Boden aus beleuchtet. Nach unten zeigende Flächen liegen jetzt im Schatten."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 66,
    "commit": "f6268a6",
    "date": "2026-12-28T14:29:54Z",

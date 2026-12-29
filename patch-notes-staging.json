@@ -4,6 +4,90 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 73,
+   "commit": "80bc628",
+   "date": "2026-12-29T19:50:11Z",
+   "sources": {
+    "2026-12-29-menu-launcher-y-mapa.json": "4806f47575dc"
+   },
+   "added": [
+    {
+     "es": "Tablero de avisos en la plaza: tres misiones diarias según el nivel, de matar o juntar, que pagan XP u oro. Cambian cada 12 horas; al tomar una, aparece otra una hora después.",
+     "en": "Notice board in the square: three daily quests for each level, hunting or gathering, that pay XP or gold. They change every 12 hours; taking one brings another an hour later.",
+     "de": "Notice board auf dem Platz: drei tägliche Quests je nach Stufe, die EP oder Gold geben. Sie wechseln alle 12 Stunden; nach Annahme einer Quest folgt eine Stunde später die nächste."
+    },
+    {
+     "es": "Opciones, Juego: Separar el registro del chat pone el combate y los avisos en su propio cuadro.",
+     "en": "Options, Game: Separate log from chat puts combat and system messages in their own box.",
+     "de": "Optionen, Spiel: Separate log from chat zeigt Kampf- und Systemmeldungen in einem eigenen Feld."
+    },
+    {
+     "es": "El launcher está en alemán. El juego, por ahora, se abre en inglés con ese idioma.",
+     "en": "The launcher is now available in German. For now, the game itself opens in English with that language.",
+     "de": "Den Launcher gibt es jetzt auf Deutsch. Das Spiel selbst startet mit dieser Sprache vorerst auf Englisch."
+    },
+    {
+     "es": "Partidas privadas: al crear una partida multijugador se le puede poner una contraseña.",
+     "en": "Private games: a multiplayer game can now be created with a password.",
+     "de": "Private Spiele: Ein Mehrspielerspiel lässt sich jetzt mit einem Passwort erstellen."
+    },
+    {
+     "es": "Lista de servidores oficiales en el menú, con buscador, filtros por región y en línea, y cuántos jugadores hay.",
+     "en": "The menu has a list of official servers with search, region and online filters, and how many players are on.",
+     "de": "Das Menü hat eine Liste der offiziellen Server mit Suche, Filtern nach Region und Status und der Spielerzahl."
+    },
+    {
+     "es": "Cuando termina un encargo de crafteo, avisa el registro y el botón muestra cuántos hay para retirar.",
+     "en": "When a crafting order finishes, the log says so and the button shows how many are ready to collect.",
+     "de": "Ist ein Handwerksauftrag fertig, steht es im Log, und der Knopf zeigt, wie viele abholbereit sind."
+    },
+    {
+     "es": "Un encargo de crafteo sin terminar se puede cancelar con su X: vuelven todos los materiales.",
+     "en": "An unfinished crafting order can be cancelled with its X: all the materials come back.",
+     "de": "Ein unfertiger Handwerksauftrag lässt sich mit dem X abbrechen: Alle Materialien kommen zurück."
+    },
+    {
+     "es": "Un clic en la fragua abre Minería, como el yunque abre Herrería.",
+     "en": "Clicking the forge opens Mining, the way the anvil opens Smithing.",
+     "de": "Ein Klick auf die Schmiede öffnet Mining, so wie der Amboss Smithing öffnet."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Crear partida reemplaza a Un jugador en el menú y ofrece Solo o Multijugador.",
+     "en": "Create game replaces Single Player in the menu and offers Solo or Multiplayer.",
+     "de": "Create game ersetzt Single Player im Menü und bietet Solo oder Multiplayer."
+    },
+    {
+     "es": "El mapa pinta la zona donde crece lo que pide una misión, como los troncos de nogal de Buena madera, no solo un ícono.",
+     "en": "The map now shades the area where a quest's materials grow, such as walnut logs, instead of showing only an icon.",
+     "de": "Die Karte färbt jetzt das Gebiet ein, in dem Questmaterial wächst, etwa Nussbaumstämme, statt nur ein Symbol zu zeigen."
+    },
+    {
+     "es": "Inspirar da 40 %, 50 % y 60 % de velocidad de ataque según su nivel (antes 15 %, 20 % y 25 %).",
+     "en": "Inspire gives 40%, 50% and 60% attack speed by level (previously 15%, 20% and 25%).",
+     "de": "Inspire gibt je nach Stufe 40 %, 50 % und 60 % Angriffstempo (vorher 15 %, 20 % und 25 %)."
+    },
+    {
+     "es": "Corregido: con lluvia o nieve, el sol y la luna se reflejaban en el agua como con el cielo despejado.",
+     "en": "Fixed: in rain or snow, the sun and moon were reflected on the water as if the sky were clear.",
+     "de": "Behoben: Bei Regen oder Schnee spiegelten sich Sonne und Mond im Wasser wie bei klarem Himmel."
+    },
+    {
+     "es": "Corregido: las paredes y ventanas cortaban por la mitad los cuadros de diálogo de los personajes.",
+     "en": "Fixed: walls and windows cut the characters' speech boxes in half.",
+     "de": "Behoben: Wände und Fenster schnitten die Sprechblasen der Figuren mittendurch."
+    },
+    {
+     "es": "Archimago: el lanzamiento sin tiempo de casteo ahora también sale en movimiento.",
+     "en": "Archmage: the cast that needs no cast time now also works while moving.",
+     "de": "Archmage: Der Zauber ohne Zauberzeit lässt sich jetzt auch in Bewegung wirken."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 72,
    "commit": "c5ac824",
    "date": "2026-12-29T15:06:29Z",

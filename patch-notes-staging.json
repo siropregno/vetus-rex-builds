@@ -4,6 +4,100 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 72,
+   "commit": "c5ac824",
+   "date": "2026-12-29T15:06:29Z",
+   "sources": {
+    "2026-12-29-pulido-qa.json": "834c20a8d7d5"
+   },
+   "added": [
+    {
+     "es": "Celso, un mercader nuevo en la casa del muelle, vende la Túnica y los Guantes de aprendiz de lino. Ahora él da la misión de las arañas diminutas, para ayudar a Andren.",
+     "en": "Celso, a new merchant at the dock house, sells the linen Apprentice's Tunic and Gloves. He now gives the tiny spider quest, to help Andren.",
+     "de": "Celso, ein neuer Händler am Dockhaus, verkauft Apprentice's Tunic und Apprentice's Gloves aus Leinen. Er vergibt jetzt die Quest mit den winzigen Spinnen, um Andren zu helfen."
+    },
+    {
+     "es": "Bruna, la hija de Nivo, abrió su herrería en la Ciudad, con fragua y yunque. Vende lo de hierro: placas, espada larga y trozos.",
+     "en": "Bruna, Nivo's daughter, has opened her smithy in the City, with a forge and an anvil. She sells iron: plate armor, the long sword and scrap.",
+     "de": "Bruna, Nivos Tochter, hat in der Stadt ihre Schmiede mit Esse und Amboss eröffnet. Sie verkauft Eisen: Plattenrüstung, Long Sword und Iron Scrap."
+    },
+    {
+     "es": "Tadeo da dos misiones: juntar tres troncos de nogal y cortarlos en tablas en su tocón. Alcanzan justo para un arco.",
+     "en": "Tadeo has two quests: gather three walnut logs and saw them into planks at his stump. That is just enough for a bow.",
+     "de": "Tadeo hat zwei Quests: drei Nussbaumstämme sammeln und sie an seinem Baumstumpf zu Brettern sägen. Das reicht genau für einen Bogen."
+    }
+   ],
+   "modified": [
+    {
+     "es": "La Ciudad cambió de cara: casas nuevas y una iglesia.",
+     "en": "The City has a new look: new houses and a church",
+     "de": "Die Stadt sieht anders aus: neue Häuser und eine Kirche."
+    },
+    {
+     "es": "La Herrería (fabricar y desguazar) se usa a 5 metros o menos de un yunque: el de Nivo o el de Bruna. Los encargos listos se retiran en cualquier lado.",
+     "en": "Smithing (crafting and salvaging) now works only within 5 meters of an anvil: Nivo's or Bruna's. Finished orders can still be collected anywhere.",
+     "de": "Schmieden (Herstellen und Zerlegen) geht jetzt nur noch höchstens 5 Meter von einem Amboss entfernt: bei Nivo oder bei Bruna. Fertige Aufträge lassen sich weiterhin überall abholen."
+    },
+    {
+     "es": "Andren se mudó al muelle con su caña. Por ahora no tiene misiones ni tienda.",
+     "en": "Andren has moved to the pier with his fishing rod. For now he has no quests and no shop.",
+     "de": "Andren ist mit seiner Angel auf den Steg gezogen. Vorerst hat er weder Quests noch einen Laden."
+    },
+    {
+     "es": "Nivo vende solo bronce: placas, espada larga y trozos. El hierro ahora lo vende su hija Bruna, y la Guadaña ya no se vende.",
+     "en": "Nivo now sells only bronze: plate armor, the long sword and scrap. His daughter Bruna sells the iron, and the Scythe is no longer for sale.",
+     "de": "Nivo verkauft nur noch Bronze: Plattenrüstung, Long Sword und Bronze Scrap. Eisen gibt es jetzt bei seiner Tochter Bruna, die Scythe wird nicht mehr verkauft."
+    },
+    {
+     "es": "El arma equipada se ve siempre: el ojo para ocultar piezas queda para el escudo, el casco, el pecho, los guantes y las piernas.",
+     "en": "The equipped weapon is always visible: the eye that hides gear is now only on the shield, helmet, chest, gloves and legs.",
+     "de": "Die angelegte Waffe ist immer sichtbar: Das Auge zum Ausblenden gibt es nur noch bei Schild, Helm, Brust, Handschuhen und Beinen."
+    },
+    {
+     "es": "Íconos nuevos para las cuatro pociones: rojo para la vida y azul para el maná, con un frasco distinto para las de regeneración. También están en la mesa de alquimia.",
+     "en": "New icons for all four potions: red for health and blue for mana, with a different flask for the regeneration ones. They also sit on the alchemy table.",
+     "de": "Neue Symbole für alle vier Tränke: Rot für Leben und Blau für Mana, mit einer eigenen Flasche für die Regenerationstränke. Sie stehen auch auf dem Alchemietisch."
+    },
+    {
+     "es": "El equipo que pide más nivel del que tienes se ve con el ícono en grises rojizos: en las tiendas, el inventario, los comercios y las recompensas de las misiones.",
+     "en": "Gear that needs a higher level than yours now shows its icon in reddish grays: in shops, your inventory, trades and quest rewards.",
+     "de": "Ausrüstung, für die deine Stufe noch nicht reicht, hat jetzt ein rötlich graues Symbol: in Läden, im Inventar, beim Handeln und bei Questbelohnungen."
+    },
+    {
+     "es": "En los libros, los títulos de sección llevan un rombo dorado. En el de habilidades, los niveles de rama que faltan se ven como el hueco de su sello de hierro.",
+     "en": "In the books, section titles carry a gold diamond. In the skill book, branch levels still to be earned look like the hollow of their iron seal.",
+     "de": "In den Büchern tragen Abschnittstitel eine goldene Raute. Im Fertigkeitenbuch sehen fehlende Zweigstufen aus wie der Abdruck ihres eisernen Siegels."
+    },
+    {
+     "es": "Las tiendas ya no muestran el material al lado del nombre: está en la ficha del objeto.",
+     "en": "Shops no longer show the material next to the name: it is on the item's card.",
+     "de": "Läden zeigen das Material nicht mehr neben dem Namen: Es steht auf der Karte des Gegenstands."
+    },
+    {
+     "es": "La lista de recetas ya no repite el material de cada objeto: lo dice el título de la sección.",
+     "en": "The recipe list no longer repeats each item's material: the section title already says it.",
+     "de": "Die Rezeptliste wiederholt das Material der Gegenstände nicht mehr: Es steht schon im Titel des Abschnitts."
+    },
+    {
+     "es": "La descripción de los trozos de metal dice que también salen de fundir mineral.",
+     "en": "Metal scrap descriptions now mention that scrap also comes from smelting ore.",
+     "de": "Die Beschreibung der Metallreste erwähnt jetzt, dass sie auch beim Schmelzen von Erz entstehen."
+    },
+    {
+     "es": "La tumba que queda donde muere un jugador es siempre la cruz chica de piedra.",
+     "en": "The grave left where a player dies is now always the small stone cross.",
+     "de": "Das Grab, das am Todesort eines Spielers bleibt, ist jetzt immer das kleine Steinkreuz."
+    },
+    {
+     "es": "Corregido: aparecían arañas y flores en el techo de la torre del puente.",
+     "en": "Fixed: spiders and flowers appeared on the roof of the tower by the bridge.",
+     "de": "Behoben: Auf dem Dach des Turms an der Brücke erschienen Spinnen und Blumen."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 71,
    "commit": "c0e7eb3",
    "date": "2026-12-29T03:31:57Z",

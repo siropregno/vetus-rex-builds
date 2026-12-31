@@ -4,6 +4,234 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 78,
+   "commit": "7818868",
+   "date": "2026-12-31T15:32:04Z",
+   "sources": {
+    "2026-12-29-banderas-launcher.json": "376b5b1e7a16",
+    "2026-12-29-chupacabra-y-lobo-de-hielo.json": "4fcb9f47cac2",
+    "2026-12-29-duelo-muerte-paga.json": "de5a27cb29c7",
+    "2026-12-30-barrio-del-rio.json": "81e15a5f4f38",
+    "2026-12-30-entrar-al-mundo.json": "1ec5c779ae1b"
+   },
+   "added": [
+    {
+     "es": "Banderas en el launcher, arriba a la derecha: cambiás de idioma con un clic, también antes de iniciar sesión.",
+     "en": "Flags in the top right corner of the launcher: switch languages with one click, even before signing in.",
+     "de": "Flaggen oben rechts im Launcher: Sprache mit einem Klick wechseln, auch vor dem Anmelden."
+    },
+    {
+     "es": "El Chupacabra (nivel 8) caza en el Bosque Dorado. Su mordida te hace sangrar y le devuelve la mitad del daño como vida: esquivala.",
+     "en": "The Chupacabra (level 8) hunts in the Golden Forest. Its bite makes you bleed and gives it back half the damage as health, so dodge it.",
+     "de": "Der Chupacabra (Stufe 8) jagt im Golden Forest. Sein Biss lässt dich bluten und gibt ihm die Hälfte des Schadens als Leben zurück: Weich ihm aus."
+    },
+    {
+     "es": "Zona nueva: la Meseta Helada, arriba, detrás del Bosque Dorado. Ahí viven los lobos de hielo (nivel 11 y 12), que te frenan el paso y los golpes. Si el piso se pone azul, salí del círculo.",
+     "en": "New zone: the Frozen Plateau, high up behind the Golden Forest. It is home to the ice wolves (level 11 and 12), which slow your movement and your attacks. When the ground turns blue, leave the circle.",
+     "de": "Neues Gebiet: das Frozen Plateau, hoch oben hinter dem Golden Forest. Die Eiswölfe dort (Stufe 11 und 12) verlangsamen Schritte und Angriffe. Wird der Boden blau, verlass den Kreis."
+    },
+    {
+     "es": "Nueve misiones de matar, del nivel 3 al 11: las dos primeras las da Celso y las otras siete, Bruna.",
+     "en": "Nine hunting quests, from level 3 to 11: Celso gives the first two and Bruna the other seven.",
+     "de": "Neun Jagdquests von Stufe 3 bis 11: Die ersten beiden gibt Celso, die anderen sieben Bruna."
+    },
+    {
+     "es": "Atlas: dos criaturas nuevas y el logro de explorador de la Meseta Helada.",
+     "en": "Atlas: two new creatures and the explorer achievement for the Frozen Plateau.",
+     "de": "Atlas: zwei neue Kreaturen und der Entdecker-Erfolg für das Frozen Plateau."
+    },
+    {
+     "es": "La Ciudad ahora se llama Belgren y llega hasta el río: un barrio nuevo con seis casas, una calle de piedra y un muelle con dos botes. También es área segura.",
+     "en": "The City is now called Belgren and reaches the river: a new quarter with six houses, a stone street and a pier with two boats. It is a safe area too.",
+     "de": "Die City heißt jetzt Belgren und reicht bis zum Fluss: ein neues Viertel mit sechs Häusern, einer Steinstraße und einem Steg mit zwei Booten. Auch dort ist es sicher."
+    },
+    {
+     "es": "Tres vecinos nuevos en el barrio del río: Irma, Arbos y Visen, el pescador del muelle. Orvel y Jaguaru tienen un botón nuevo, Hablar: cuentan parte de la historia de Belgren.",
+     "en": "Three new neighbours in the river quarter: Irma, Arbos and Visen, the fisherman on the pier. Orvel and Jaguaru have a new Talk button: they tell part of the story of Belgren.",
+     "de": "Drei neue Nachbarn im Flussviertel: Irma, Arbos und Visen, der Fischer am Steg. Orvel und Jaguaru erzählen mit dem neuen Knopf Talk einen Teil der Geschichte von Belgren."
+    },
+    {
+     "es": "Séptimo hijo: un lobo único de nivel 15 en el Bosque embrujado. Llama a otros y deja un círculo de niebla que lastima. Lo pide Lobbe desde el nivel 12, después de la misión de Arbos.",
+     "en": "Seventh son: a unique level 15 wolf in the Haunted Forest. It calls others and leaves a circle of mist that hurts. Lobbe asks for it from level 12, after the quest from Arbos.",
+     "de": "Seventh son: ein einzigartiger Wolf der Stufe 15 im Haunted Forest. Er ruft andere und hinterlässt Nebel, der verletzt. Quest bei Lobbe ab Stufe 12, nach der von Arbos."
+    },
+    {
+     "es": "Misión nueva de Irma desde el nivel 7: la tumba de su hijo Emil, en el cementerio de la iglesia. Después viene la de los Bebesangres.",
+     "en": "New quest from Irma from level 7: the grave of her son Emil, in the graveyard by the church. The Bloodeater quest comes after it.",
+     "de": "Neue Quest von Irma ab Stufe 7: das Grab ihres Sohnes Emil auf dem Friedhof bei der Kirche. Danach folgt die Bloodeater-Quest."
+    },
+    {
+     "es": "Al pasar el mouse por la tumba de quien ya reapareció se lee su nombre. Con clic derecho en la de otro jugador se le pueden presentar respetos, y le llega el aviso en el registro.",
+     "en": "Hovering the grave of someone who has already respawned shows their name. Right-clicking another player's grave offers to pay respects, and they are told in the log.",
+     "de": "Mit der Maus über dem Grab von jemandem, der schon zurück ist, erscheint der Name. Rechtsklick auf das Grab anderer erweist Respekt, und sie lesen es im Log."
+    },
+    {
+     "es": "En Opciones > Gráficos se elige cuánto pasto se ve: Desactivado, Baja, Media o Alta. Sin pasto el juego usa menos memoria.",
+     "en": "Options > Graphics now sets how much grass is shown: Deactivated, Low, Medium or High. Without grass the game uses less memory.",
+     "de": "Unter Optionen > Grafik lässt sich einstellen, wie viel Gras zu sehen ist: Deactivated, Low, Medium oder High. Ohne Gras braucht das Spiel weniger Speicher."
+    },
+    {
+     "es": "Los cuatro casilleros de la izquierda son para consumibles, con F1 a F4. En la barra de habilidades ahora van también armas y armaduras: su tecla las equipa y la misma las quita.",
+     "en": "The four slots on the left are for consumables, on F1 to F4. Weapons and armor now go on the skill bar too: their key equips them, and the same key takes them off.",
+     "de": "Die vier Plätze links sind für Verbrauchsgüter, auf F1 bis F4. Waffen und Rüstung passen jetzt auch in die Schnellleiste: Ihre Taste legt sie an und dieselbe legt sie wieder ab."
+    }
+   ],
+   "modified": [
+    {
+     "es": "Las arañas grandes ahora aparecen de nivel 5 a 6, y los lobizones, de 9 a 10.",
+     "en": "Big Forest Spiders now appear at level 5 to 6, and Lobizones at level 9 to 10.",
+     "de": "Große Waldspinnen erscheinen jetzt auf Stufe 5 bis 6, Lobizones auf Stufe 9 bis 10."
+    },
+    {
+     "es": "Los números de daño y los avisos como \"evasión\" suben más lento y duran el doble: ahora se llegan a leer.",
+     "en": "Damage numbers and notices such as \"dodge\" rise more slowly and last twice as long, so you can read them.",
+     "de": "Schadenszahlen und Hinweise wie \"Ausweichen\" steigen langsamer auf und bleiben doppelt so lange sichtbar."
+    },
+    {
+     "es": "Las criaturas se ven a 100 m con cualquier calidad gráfica (antes, 260 m con Alta) y se mueven desde los 70 m (antes, 30).",
+     "en": "Creatures are visible up to 100 m on every graphics quality (was 260 m on High) and start moving at 70 m (was 30).",
+     "de": "Kreaturen sind bei jeder Grafikqualität bis 100 m sichtbar (vorher 260 m bei hoher) und bewegen sich ab 70 m (vorher 30)."
+    },
+    {
+     "es": "El ping sobre un recolectable marca con la bolsa.",
+     "en": "Pinging something you can gather now marks it with the bag icon.",
+     "de": "Ein Ping auf etwas Sammelbares zeigt jetzt das Beutelsymbol."
+    },
+    {
+     "es": "Nuevos diálogos: saludos, frases al pasar y misiones de todos los personajes.",
+     "en": "New dialogue: greetings, passing remarks and quest texts for every character.",
+     "de": "Neue Dialoge: Begrüßungen, Bemerkungen im Vorbeigehen und Questtexte aller Figuren."
+    },
+    {
+     "es": "Morir en pleno duelo, por una criatura o ahogado, ahora es perderlo y se paga la apuesta. Antes el duelo se cancelaba.",
+     "en": "Dying mid-duel, to a creature or by drowning, now loses the duel and pays the bet. Before, the duel was cancelled.",
+     "de": "Wer mitten im Duell durch eine Kreatur oder Ertrinken stirbt, verliert es jetzt und zahlt den Einsatz. Bisher wurde das Duell abgebrochen."
+    },
+    {
+     "es": "Belgren está más ordenada: plaza y calles parejas, un arco en la entrada y los mercaderes más cerca entre sí. El mapa y el minimapa ya la muestran así.",
+     "en": "Belgren is tidier: a level square and even streets, an arch at the entrance and the merchants closer together. The map and minimap show it as it is now.",
+     "de": "Belgren ist aufgeräumter: ebener Platz, ebene Straßen, ein Torbogen am Eingang und kürzere Wege zwischen den Händlern. Karte und Minikarte zeigen es so."
+    },
+    {
+     "es": "Tres misiones de Bruna cambian de vecino: la del Bebesangres la da Irma desde el nivel 7; la de los lobos, Arbos desde el 8; y la del Séptimo hijo, Lobbe. Las ya empezadas siguen con ellos.",
+     "en": "Three of Bruna's quests change hands: Irma gives the Bloodeater one from level 7, Arbos the wolf one from level 8 and Lobbe the Seventh son one. Quests in progress carry on with them.",
+     "de": "Drei von Brunas Quests wechseln: Irma gibt die Bloodeater-Quest ab Stufe 7, Arbos die Wolf-Quest ab Stufe 8 und Lobbe die vom Seventh son. Begonnene Quests laufen bei ihnen weiter."
+    },
+    {
+     "es": "Todos los personajes tienen textos nuevos: otro saludo, que crece después de ciertas misiones, y otros motivos para lo que piden.",
+     "en": "Every character has new texts: a new greeting, which grows after certain quests, and new reasons for what they ask.",
+     "de": "Alle Figuren haben neue Texte: eine neue Begrüßung, die nach bestimmten Quests länger wird, und neue Gründe für ihre Bitten."
+    },
+    {
+     "es": "Celso ahora junta seda. Su tercera misión termina al hablar con Orvel y abre las misiones de Belgren. Si ya estaba empezada, sigue con el paso nuevo.",
+     "en": "Celso now wants silk. His third quest ends by talking to Orvel and unlocks the quests in Belgren. If it was already in progress, it carries on with the new step.",
+     "de": "Celso braucht jetzt Seide. Seine dritte Quest endet bei Orvel und schaltet die Quests in Belgren frei. War sie schon begonnen, geht es mit dem neuen Schritt weiter."
+    },
+    {
+     "es": "La misión de los Protectores del bosque pide también el martillo de Nivo, que suelta el último, y suma un martillo de guerra de hierro. Si ya estaba lista, hace falta matar uno más.",
+     "en": "The Forest Keeper quest now also asks for Nivo's Hammer, dropped by the last one, and adds an iron War Hammer to the reward. If it was already done, one more kill is needed.",
+     "de": "Die Forest-Keeper-Quest verlangt jetzt auch Nivo's Hammer, den der letzte fallen lässt, und gibt zusätzlich einen War Hammer aus Eisen. War sie schon fertig, fehlt noch einer."
+    },
+    {
+     "es": "Nombres nuevos: el Pombero ahora es el Protector del bosque; el Lobizón, el Lobo oscuro; y el Chupacabra, el Bebesangres.",
+     "en": "New names: the Pombero is now the Forest Keeper, the Lobizon the Dark Wolf and the Chupacabra the Bloodeater.",
+     "de": "Neue Namen: Der Pombero heißt jetzt Forest Keeper, der Lobizon Dark Wolf und der Chupacabra Bloodeater."
+    },
+    {
+     "es": "Debajo del nombre de cada criatura se lee su tipo: alimaña (las arañas), monstruo o bestia (los lobos). Los élites muestran los dos: \"Bestia · Élite\".",
+     "en": "Each creature shows its type under its name: vermin (the spiders), monster or beast (the wolves). Elites show both: \"Beast · Elite\".",
+     "de": "Unter dem Namen jeder Kreatur steht ihre Art: Vermin (die Spinnen), Monster oder Beast (die Wölfe). Elite zeigt beides: \"Beast · Elite\"."
+    },
+    {
+     "es": "El Lobo oscuro élite ya no aúlla ni llama a otros: ahora lo hace solo el Séptimo hijo. La misión de matar 12 lobizones, si estaba en curso, ahora pide matar al Séptimo hijo.",
+     "en": "The elite Dark Wolf no longer howls or calls others: only Seventh son does now. The quest to kill 12 Lobizones, if it was in progress, now asks for Seventh son.",
+     "de": "Der Elite-Dark-Wolf heult nicht mehr und ruft keine anderen: Das macht jetzt nur noch Seventh son. Die Quest mit 12 Lobizones verlangt, falls begonnen, jetzt Seventh son."
+    },
+    {
+     "es": "Los personajes ya no hablan cada vez que alguien pasa cerca, solo de vez en cuando y sin repetir la misma frase, y ya no explican cómo pelear.",
+     "en": "Characters no longer speak every time someone walks by, only once in a while and without repeating the same line, and they no longer explain how to fight.",
+     "de": "Figuren sprechen nicht mehr jedes Mal, wenn jemand vorbeigeht, nur ab und zu und ohne denselben Satz zu wiederholen, und sie erklären nicht mehr das Kämpfen."
+    },
+    {
+     "es": "El aviso rojo en el piso de los ataques de las criaturas es un círculo de borde suave, sin línea. El del lobo de hielo también es rojo.",
+     "en": "The red warning on the ground for creature attacks is now a circle with a soft edge and no outline. The ice wolf's is red too.",
+     "de": "Die rote Warnung am Boden bei Angriffen der Kreaturen ist jetzt ein Kreis mit weichem Rand ohne Linie. Beim Eiswolf ist sie auch rot."
+    },
+    {
+     "es": "Los personajes solo muestran las misiones que ya se pueden tomar. Las que piden más nivel aparecen al llegar a él.",
+     "en": "Characters only show quests that can be taken now. Quests that need a higher level appear once it is reached.",
+     "de": "Figuren zeigen nur Quests, die schon verfügbar sind. Quests für höhere Stufen erscheinen, sobald die Stufe erreicht ist."
+    },
+    {
+     "es": "\"Lista para entregar\", debajo del minimapa, abre la ventana de la misión, y ahí se completa con su botón. Esas misiones ahora se leen también sobre la nieve.",
+     "en": "\"Ready to turn in\", under the minimap, opens the quest window, where its button completes it. Those quests are now readable over snow too.",
+     "de": "\"Ready to turn in\" unter der Minikarte öffnet das Quest-Fenster, wo ein Knopf sie abschließt. Diese Quests sind jetzt auch vor Schnee gut lesbar."
+    },
+    {
+     "es": "En la ventana de los personajes, las misiones llevan un \"!\" si se pueden tomar y un \"?\" si están listas, con la cantidad al final: \"Matar Lobo oscuro (10)\". Al aceptar una, la ventana se cierra.",
+     "en": "In the character window, quests show a \"!\" when available and a \"?\" when ready, with the amount at the end: \"Kill Dark Wolf (10)\". Accepting one closes the window.",
+     "de": "Im Fenster der Figuren steht \"!\" für verfügbare und \"?\" für fertige Quests, die Anzahl am Ende: \"Kill Dark Wolf (10)\". Beim Annehmen schließt sich das Fenster."
+    },
+    {
+     "es": "El tocón de Tadeo ahora se llama Hacha de carpintería. Las misiones de juntar y fabricar de Orvel y Tadeo dan 195 de XP (antes, 30 o 40).",
+     "en": "Tadeo's stump is now called Carpentry axe. The gathering and crafting quests from Orvel and Tadeo give 195 XP (before, 30 or 40).",
+     "de": "Tadeos Hackklotz heißt jetzt Carpentry axe. Die Sammel- und Handwerksquests von Orvel und Tadeo geben 195 XP (vorher 30 oder 40)."
+    },
+    {
+     "es": "El Bosque embrujado tiene menos pinos, más árboles secos y otros colores, sin azules ni violetas. La roca de la nieve pasa de celeste a gris pizarra.",
+     "en": "The Haunted Forest has fewer pines, more dead trees and new colors without blue or purple. The rock in the snow lands goes from light blue to slate gray.",
+     "de": "Der Haunted Forest hat weniger Kiefern, mehr tote Bäume und neue Farben ohne Blau und Violett. Der Fels im Schnee ist jetzt schiefergrau statt hellblau."
+    },
+    {
+     "es": "La Meseta Helada ya no es lisa: tiene lomas, paredes de roca, pinos con nieve blanca y un lago al pie de la loma del norte. En el medio es hondo: ahí se ahoga cualquiera.",
+     "en": "The Frozen Plateau is no longer flat: it has hills, rock faces, pines with white snow and a lake at the foot of its northern ridge. The middle is deep enough to drown in.",
+     "de": "Das Frozen Plateau ist nicht mehr flach: Es hat Hügel, Felswände, Kiefern mit weißem Schnee und am Fuß des nördlichen Hügels einen See, in dessen Mitte man ertrinken kann."
+    },
+    {
+     "es": "El pasto cubre parejo todo el suelo, sin manchones pelados, y en la nieve asoman matas blancas. Los pinos y los abedules se mueven con el viento.",
+     "en": "Grass covers the ground evenly, with no bare patches, and white tufts show through the snow. Pines and birches sway in the wind.",
+     "de": "Gras bedeckt den Boden gleichmäßig, ohne kahle Stellen, und aus dem Schnee ragen weiße Büschel. Kiefern und Birken wiegen sich im Wind."
+    },
+    {
+     "es": "El ping de un material o de un objeto que se usa queda fijo arriba, como el de una criatura, y el del objeto lleva una mano. En el cementerio de Belgren se reaparece mirando al portón.",
+     "en": "Pings on materials and usable objects now stay fixed above them, as with creatures, and objects show a hand. Respawning in the graveyard of Belgren now faces the gate.",
+     "de": "Pings auf Materialien und benutzbare Objekte bleiben fest darüber, wie bei Kreaturen, Objekte mit einer Hand. Auf dem Friedhof von Belgren blickt man nach dem Respawn zum Tor."
+    },
+    {
+     "es": "Lo que se recibe aparece primero en el inventario hasta cerrarlo u ordenarlo. Lo que va a la canasta de venta, ahora más ancha, deja de verse ahí, y ya se venden juntos dos objetos iguales.",
+     "en": "What is received shows first in the inventory until it is closed or sorted. What goes in the sell basket, now wider, leaves it, and two equal items can now be sold together.",
+     "de": "Neues steht im Inventar oben, bis es geschlossen oder sortiert wird. Was im nun breiteren Verkaufskorb liegt, ist dort nicht zu sehen, und zwei gleiche Gegenstände sind zusammen verkäuflich."
+    },
+    {
+     "es": "En el libro de habilidades, las aprendidas se ven disponibles aunque falte el arma. SHIFT ahora compara con lo equipado también en tiendas, recetas y recompensas.",
+     "en": "In the skill book, learned skills look available even without the right weapon. SHIFT now also compares with what is equipped in shops, recipes and rewards.",
+     "de": "Im Fähigkeitenbuch sehen gelernte Fähigkeiten auch ohne die passende Waffe verfügbar aus. SHIFT vergleicht nun auch in Läden, Rezepten und Belohnungen mit der Ausrüstung."
+    },
+    {
+     "es": "El nombre de un GM lleva [GM] sobre la cabeza y la corona del líder se ve solo en su tarjeta del grupo. En la pantalla de personajes, el arma y el escudo van en la espalda.",
+     "en": "A GM's name now has [GM] above the head, and the leader's crown is only shown on their party card. On the character screen, the weapon and shield are on the back.",
+     "de": "Über dem Kopf eines GM steht jetzt [GM], und die Krone des Anführers ist nur auf seiner Gruppenkarte zu sehen. Im Charakterbildschirm sind Waffe und Schild auf dem Rücken."
+    },
+    {
+     "es": "Corregido: Porrazo mostraba también el efecto de ralentizado. Con Maestro del control, ese efecto se ve recién cuando el enemigo despierta.",
+     "en": "Fixed: Wallop also showed the slow effect. With Master of Control, that effect now appears only when the enemy wakes up.",
+     "de": "Behoben: Wallop zeigte auch den Verlangsamungseffekt. Mit Master of Control erscheint er jetzt erst, wenn der Gegner wieder aufwacht."
+    },
+    {
+     "es": "Corregido: algunos materiales decían servir para oficios que no los usan, como la seda de araña, y la tumba de quien moría aparecía de costado.",
+     "en": "Fixed: some materials claimed to be useful for crafts that do not use them, such as spider silk, and the grave of a fallen player appeared sideways.",
+     "de": "Behoben: Einige Materialien nannten Berufe, die sie gar nicht verwenden, wie Spider Silk, und das Grab gefallener Spieler erschien seitlich gedreht."
+    },
+    {
+     "es": "Entrar al mundo muestra primero los servidores oficiales. En la misma pantalla te unís a la partida de un amigo o creás una, solo o multijugador.",
+     "en": "Enter world now opens on the official servers. On the same screen you can join a friend's game or create one, solo or multiplayer.",
+     "de": "Enter world zeigt jetzt zuerst die offiziellen Server. Auf demselben Bildschirm trittst du dem Spiel eines Freundes bei oder erstellst eins, allein oder im Mehrspielermodus."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 73,
    "commit": "80bc628",
    "date": "2026-12-29T19:50:11Z",

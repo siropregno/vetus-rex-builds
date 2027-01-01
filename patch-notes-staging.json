@@ -4,6 +4,24 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 83,
+   "commit": "5900327",
+   "date": "2027-01-01T15:29:21Z",
+   "sources": {
+    "2027-01-01-sonidos-criaturas.json": "091d8e4fd96d"
+   },
+   "added": [
+    {
+     "es": "Sonidos propios para Lobo oscuro, Lobo de hielo, Bebesangres y Protector del bosque: al atacar, al recibir un golpe y al morir, con variantes.",
+     "en": "Dark Wolf, Ice Wolf, Bloodeater and Forest Keeper now have their own sounds for attacking, getting hit and dying, with variations.",
+     "de": "Dark Wolf, Ice Wolf, Bloodeater und Forest Keeper haben jetzt eigene Geräusche beim Angreifen, bei Treffern und beim Sterben, mit Varianten."
+    }
+   ],
+   "modified": [],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 81,
    "commit": "731a498",
    "date": "2027-01-01T14:26:55Z",

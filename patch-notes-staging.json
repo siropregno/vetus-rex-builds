@@ -4,6 +4,59 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 84,
+   "commit": "08b9f42",
+   "date": "2027-01-01T21:13:36Z",
+   "sources": {
+    "2027-01-01-fichas-y-dialogos.json": "96facc7667a4"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "La ficha de una misión se actualiza mientras está abierta: muestra el avance y, cuando queda lista, a quién entregarla.",
+     "en": "An open quest card now updates on its own: it shows progress and, once the quest is ready, who to turn it in to.",
+     "de": "Eine geöffnete Questkarte aktualisiert sich jetzt von selbst: mit Fortschritt und, sobald die Quest fertig ist, wo sie abgegeben wird."
+    },
+    {
+     "es": "Abandonar una misión desde la ventana de un personaje ahora pide un segundo clic.",
+     "en": "Abandoning a quest from a character's window now asks for a second click.",
+     "de": "Das Abbrechen einer Quest im Fenster eines Charakters verlangt jetzt einen zweiten Klick."
+    },
+    {
+     "es": "Corregido: al cortarse la partida, el aviso de desguazar piezas raras o la ficha de una misión quedaban sobre el menú.",
+     "en": "Fixed: when a session dropped, the rare piece salvage prompt or a quest card could stay on top of the menu.",
+     "de": "Behoben: Nach einem Verbindungsabbruch blieben die Abfrage zum Zerlegen seltener Teile oder eine Questkarte über dem Menü liegen."
+    },
+    {
+     "es": "Corregido: dos de las caras masculinas atravesaban el Yelmo del Sol de Plata por la frente y el mentón.",
+     "en": "Fixed: two of the masculine faces poked through the Silver Sun Helmet at the forehead and chin.",
+     "de": "Behoben: Zwei der männlichen Gesichter ragten an Stirn und Kinn durch den Silver Sun Helmet."
+    },
+    {
+     "es": "Corregido: las ramas de dos pinos atravesaban las paredes de la iglesia de la aldea nevada.",
+     "en": "Fixed: the branches of two pines went through the walls of the church in the snowy village.",
+     "de": "Behoben: Die Äste zweier Kiefern ragten durch die Mauern der Kirche im verschneiten Dorf."
+    },
+    {
+     "es": "Corregido: el Aura sanadora, Escarcha y la Lluvia de flechas dibujaban su zona a una distancia fija y no donde caen.",
+     "en": "Fixed: Healing Aura, Frost and Rain of Arrows drew their area at a fixed distance instead of where they land.",
+     "de": "Behoben: Healing Aura, Frost und Rain of Arrows zeigten ihren Bereich in festem Abstand statt am Einschlagsort."
+    },
+    {
+     "es": "Corregido: la estela de Embestida acompaña todo el recorrido.",
+     "en": "Fixed: the Charge trail now follows the whole run.",
+     "de": "Behoben: Die Spur von Charge folgt jetzt der gesamten Strecke."
+    },
+    {
+     "es": "Doce habilidades, como Llamarada y Proyectil arcano, suenan junto con el impacto; antes el sonido llegaba tarde.",
+     "en": "Twelve skills, such as Flame Burst and Arcane Bolt, now sound on impact; their sound used to come late.",
+     "de": "Zwölf Fähigkeiten, darunter Flame Burst und Arcane Bolt, klingen jetzt beim Einschlag; vorher kam der Ton zu spät."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 83,
    "commit": "5900327",
    "date": "2027-01-01T15:29:21Z",

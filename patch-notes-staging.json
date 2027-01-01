@@ -4,6 +4,29 @@
  "releases": [
   {
    "version": "0.2.3.0",
+   "build": 81,
+   "commit": "731a498",
+   "date": "2027-01-01T14:26:55Z",
+   "sources": {
+    "2026-12-31-aldea-nevada-y-textos.json": "8ae88ff6d9d3"
+   },
+   "added": [],
+   "modified": [
+    {
+     "es": "Pueblo de nieve: la nieve y la roca se unen con un borde suave, sin forma de serrucho, y dos pinos que estaban hundidos hasta la copa ya se ven enteros.",
+     "en": "Snow Village: snow and rock now blend with a soft edge instead of a jagged one, and two pines that were sunk up to their tops now stand at full height.",
+     "de": "Snow Village: Schnee und Fels gehen jetzt weich statt gezackt ineinander über, und zwei bis zur Krone versunkene Kiefern stehen wieder in voller Höhe."
+    },
+    {
+     "es": "Corregido: el aviso de una misión lista para completar indicaba un botón que ya no estaba ahí. Ahora dice dónde se completa.",
+     "en": "Fixed: the message for a quest ready to complete pointed to a button that was no longer there. It now says where to complete it.",
+     "de": "Behoben: Der Hinweis auf eine abschließbare Quest nannte einen Knopf, den es dort nicht mehr gab. Jetzt steht dort, wo sie abgeschlossen wird."
+    }
+   ],
+   "removed": []
+  },
+  {
+   "version": "0.2.3.0",
    "build": 78,
    "commit": "7818868",
    "date": "2026-12-31T15:32:04Z",
